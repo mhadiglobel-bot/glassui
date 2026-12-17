@@ -23,7 +23,7 @@ const NOTIFY_AFTER: Duration = Duration::from_secs(10);
 
 /// The argument of the start at sign-in (`rf_win::dialogs::set_start_with_windows`): the app starts with no window. What runs in the
 /// background starts as at any start (the Dock, DirectLook, the update check, the tray icon when the setting has it); the first window
-/// comes when the user opens rustyfiles, at once, since the process is already there. A start like this while rustyfiles already runs
+/// comes when the user opens glassui, at once, since the process is already there. A start like this while glassui already runs
 /// only greets it (`search_pipe::START_MSG`, which opens nothing).
 pub const START_ARG: &str = "--background";
 
@@ -33,18 +33,18 @@ pub fn quitting() -> bool {
 
 fn labels() -> rf_win::tray::Labels {
     rf_win::tray::Labels {
-        tooltip: "rustyfiles".into(),
-        open: t!("rustyfiles'ı aç").into(),
+        tooltip: "glassui".into(),
+        open: t!("glassui'ı aç").into(),
         new_window: t!("Yeni pencere").into(),
         settings: t!("Ayarlar").into(),
         quit: t!("Çıkış").into(),
     }
 }
 
-/// Bu süreç DirectLook: rustyfiles'ın bildirim alanı simgesi gösterilmez (DirectLook'un kendisi var).
+/// Bu süreç DirectLook: glassui'ın bildirim alanı simgesi gösterilmez (DirectLook'un kendisi var).
 pub static DIRECTLOOK_PROCESS: AtomicBool = AtomicBool::new(false);
 
-/// This process is the dock (`rustyfiles --dock`): a side process like DirectLook, so it owns no tray icon, no name index and no
+/// This process is the dock (`glassui --dock`): a side process like DirectLook, so it owns no tray icon, no name index and no
 /// hotkey, and does not start or stop the dock itself.
 pub static DOCK_PROCESS: AtomicBool = AtomicBool::new(false);
 
@@ -53,7 +53,7 @@ pub static DOCK_PROCESS: AtomicBool = AtomicBool::new(false);
 /// services (Dock, DirectLook, Explorer catch, handover/search pipes) to the elevated instance.
 pub static ONE_SHOT_PROCESS: AtomicBool = AtomicBool::new(false);
 
-/// A process that only helps the main rustyfiles (DirectLook, the dock) and must leave the machine-wide things to it.
+/// A process that only helps the main glassui (DirectLook, the dock) and must leave the machine-wide things to it.
 pub fn side_process() -> bool {
     DIRECTLOOK_PROCESS.load(Ordering::Relaxed) || DOCK_PROCESS.load(Ordering::Relaxed)
 }
@@ -123,7 +123,7 @@ pub fn sync_tray(run_in_background: bool, hide_tray_icon: bool) {
         rf_win::tray::hide();
     }
     // One icon in the notification area: while ours is there DirectLook leaves its own out. That ours IS there it sees from this
-    // sign, not from the setting alone: with background mode on and rustyfiles quit (or never started) there was no icon at all,
+    // sign, not from the setting alone: with background mode on and glassui quit (or never started) there was no icon at all,
     // DirectLook's settings and its Quit out of reach. The sign goes with this process however it ends.
     thread_local! {
         static HERE: std::cell::RefCell<Option<rf_win::single_instance::Presence>> = const { std::cell::RefCell::new(None) };
@@ -137,7 +137,7 @@ pub fn sync_tray(run_in_background: bool, hide_tray_icon: bool) {
     }
 }
 
-/// The name of the sign "rustyfiles has its icon in the notification area" (see [`sync_tray`]).
+/// The name of the sign "glassui has its icon in the notification area" (see [`sync_tray`]).
 pub fn tray_sign() -> String {
     format!("{}-tray", rf_win::single_instance::instance_name())
 }
@@ -185,7 +185,7 @@ fn on_tray(e: rf_win::tray::TrayEvent, cx: &mut App) {
 /// "Çıkış" (the tray icon's, the toolbar's "..." menu's and the dock's, issue 410): the sessions are saved and every window closes, so
 /// the process ends whatever keeps it running otherwise (background mode). The Dock and DirectLook, processes of their own, are told
 /// to end too (the reporter on 1.0.3: "clicking Exit only closes the file explorer window. The Dock and other background processes
-/// continue running"); the next start of rustyfiles brings the Dock back, its switch is left as it is. NOT the Dock while there is no
+/// continue running"); the next start of glassui brings the Dock back, its switch is left as it is. NOT the Dock while there is no
 /// Explorer: it is the taskbar then, and quitting the file manager must not take the taskbar away.
 pub fn quit_all(cx: &mut App) {
     QUITTING.store(true, Ordering::Relaxed);
@@ -207,7 +207,7 @@ pub fn quit_all(cx: &mut App) {
     }
 }
 
-/// An operation ended: notify when it was long and rustyfiles is not in front, and give a sound when it was long, if so set.
+/// An operation ended: notify when it was long and glassui is not in front, and give a sound when it was long, if so set.
 pub fn op_finished(ops: &Entity<Ops>, id: u64, cx: &mut App) {
     let (notify, sound) = {
         let s = cx.global::<crate::settings::Settings>();

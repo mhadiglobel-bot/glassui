@@ -304,7 +304,7 @@ mod tests {
     /// Issue 2203: a link in Settings did nothing. An address is no shell item and has no folder.
     #[test]
     fn an_address_is_launched_as_an_address() {
-        for url in ["https://github.com/gelenmedya/rustyfiles", "https://rustyfiles.com", "ms-windows-store://pdp/?ProductId=9N240DPGLG00", "ftp://host:21/DCIM"] {
+        for url in ["https://github.com/mhadiglobel-bot/glassui", "https://glassui.affhat.com", "ms-windows-store://pdp/?ProductId=9N240DPGLG00", "ftp://host:21/DCIM"] {
             let l = launch(Path::new(url));
             assert_eq!(l.dir, None, "{url}");
             assert!(l.address, "{url}");
@@ -422,7 +422,7 @@ mod tests {
 
     #[test]
     fn urls_are_told_from_paths() {
-        assert!(looks_like_url("https://rustyfiles.com"));
+        assert!(looks_like_url("https://glassui.affhat.com"));
         assert!(looks_like_url("ftp://host/dir"));
         assert!(looks_like_url("git+ssh://host/x y"));
         assert!(!looks_like_url(r"C:\a\b"));

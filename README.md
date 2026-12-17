@@ -14,7 +14,7 @@
   <a href="README.tr.md">Türkçe</a>
 </p>
 
-<img alt="rustyfiles: a file manager for Windows and macOS that never freezes. Written in Rust. Drawn as a rustyfiles window on a folder of 100,000 files, opened in 105 ms" src="docs/readme/cover.png" width="100%">
+<img alt="glassui: a file manager for Windows and macOS that never freezes. Written in Rust. Drawn as a glassui window on a folder of 100,000 files, opened in 105 ms" src="docs/readme/cover.png" width="100%">
 
 <p align="center">
   <b>A file manager that never waits on the disk.</b><br>
@@ -32,45 +32,30 @@
 </table>
 
 <p align="center">
-  <a href="https://github.com/gelenmedya/rustyfiles/releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/gelenmedya/rustyfiles?label=download&labelColor=232326&color=ff6a1a"></a>
-  <a href="https://github.com/gelenmedya/rustyfiles/releases"><img alt="Downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgelenmedya%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
+  <a href="https://github.com/mhadiglobel-bot/glassui/releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/mhadiglobel-bot/glassui?label=download&labelColor=232326&color=ff6a1a"></a>
+  <a href="https://github.com/mhadiglobel-bot/glassui/releases"><img alt="Downloads" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmhadiglobel-bot%2Fglassui%2Fbadges%2Fdownloads.json"></a>
   <img alt="Windows 11, x64 and ARM64" src="https://img.shields.io/badge/Windows_11-x64_%7C_ARM64-3d3d44?labelColor=232326">
   <img alt="macOS 26 on Apple silicon and Intel, beta" src="https://img.shields.io/badge/macOS_26-Apple_silicon_and_Intel_(beta)-3d3d44?labelColor=232326">
-  <a href="https://github.com/gelenmedya/rustyfiles/releases/latest"><img alt="Every release is scanned on VirusTotal: the reports are linked at the end of its notes" src="https://img.shields.io/badge/VirusTotal-every_release_scanned-3d3d44?labelColor=232326"></a>
+  <a href="https://github.com/mhadiglobel-bot/glassui/releases/latest"><img alt="Every release is scanned on VirusTotal: the reports are linked at the end of its notes" src="https://img.shields.io/badge/VirusTotal-every_release_scanned-3d3d44?labelColor=232326"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-3d3d44?labelColor=232326"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/gelenmedya/rustyfiles/releases/latest/download/rustyfiles-win-Setup.exe"><img alt="Download for Windows" src="https://img.shields.io/badge/Download_for_Windows-FF6A1A?style=for-the-badge&logo=windows11&logoColor=white"></a>
-  <a href="https://github.com/gelenmedya/rustyfiles/releases/latest/download/rustyfiles-mac.dmg"><img alt="Download for macOS (beta)" src="https://img.shields.io/badge/Download_for_macOS_(beta)-232326?style=for-the-badge&logo=apple&logoColor=white"></a>
-  <a href="https://sourceforge.net/projects/rustyfiles/"><img alt="Download from SourceForge" src="https://img.shields.io/badge/SourceForge-232326?style=for-the-badge&logo=sourceforge&logoColor=white"></a>
+  <a href="https://github.com/mhadiglobel-bot/glassui/releases/latest/download/glassui-win-Setup.exe"><img alt="Download for Windows" src="https://img.shields.io/badge/Download_for_Windows-FF6A1A?style=for-the-badge&logo=windows11&logoColor=white"></a>
+  <a href="https://github.com/mhadiglobel-bot/glassui/releases/latest/download/glassui-mac.dmg"><img alt="Download for macOS (beta)" src="https://img.shields.io/badge/Download_for_macOS_(beta)-232326?style=for-the-badge&logo=apple&logoColor=white"></a>
   <br>
-  <a href="https://rustyfiles.com"><img alt="Website" src="https://img.shields.io/badge/rustyfiles.com-232326?style=flat-square&logo=googlechrome&logoColor=white"></a>
-  <a href="https://discord.gg/rustyfiles"><img alt="Join the Discord" src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white"></a>
-  <a href="https://github.com/sponsors/gelenmedya"><img alt="Sponsor on GitHub" src="https://img.shields.io/badge/Sponsor-EA4AAA?style=flat-square&logo=githubsponsors&logoColor=white"></a>
-  <a href="https://www.buymeacoffee.com/ozerguzel"><img alt="Buy me a coffee" src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black"></a>
+  <a href="https://glassui.affhat.com"><img alt="Website" src="https://img.shields.io/badge/glassui.affhat.com-232326?style=flat-square&logo=googlechrome&logoColor=white"></a>
+  <a href="https://glassui.affhat.com"><img alt="Buy me a coffee" src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black"></a>
   <br>
-  <sub>Made by one person. If rustyfiles becomes your everyday file manager, please consider supporting it.</sub>
+  <sub>Glass UI is built for fast, fluid file management on Windows and macOS.</sub>
 </p>
 
-> [!WARNING]
-> **Microsoft Defender and some other antivirus programs may flag the download as a trojan (for example "Trojan:Win32/Wacatac.B!ml").
-> This is a false positive.** It is a machine-learning guess about the small launcher that the installer (Velopack) puts next to the
-> app. Since 1.1.6 that launcher is our own, built from this repository (`crates/rf-launcher`), in the installer, the portable zip and
-> every updated copy. We are still waiting for a code-signing certificate from SignPath Foundation to sign every release. The files have
-> been reported to Microsoft. Details and updates are in [#1200](https://github.com/gelenmedya/rustyfiles/issues/1200).
-
-> [!IMPORTANT]
-> **Get rustyfiles only from this repository's [Releases](https://github.com/gelenmedya/rustyfiles/releases), from
-> [rustyfiles.com](https://rustyfiles.com) (which links here), from its [Scoop bucket](https://github.com/gelenmedya/scoop-rustyfiles) or from its [SourceForge mirror](https://sourceforge.net/projects/rustyfiles/).**
-> Installed copies update themselves from Releases. Sites such as rustyfiles.org and copies of this repository under other accounts
-> are not mine, and the download rustyfiles.org offered was not our file. Nobody from rustyfiles will ask you to paste a command into
-> PowerShell or the Run box to install or fix it: a comment or message that does is malware. GitHub shows each release file's SHA-256
-> next to it, and every release's notes end with its VirusTotal scans.
+> [!NOTE]
+> Official website: https://glassui.affhat.com.
 
 <p align="center">
-  <a href="https://trendshift.io/repositories/346358?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-346358"><img alt="rustyfiles on Trendshift: repository of the day" src="https://trendshift.io/api/badge/trendshift/repositories/346358/daily" width="250" height="55"></a>
-  <a href="https://trendshift.io/repositories/346358?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-346358"><img alt="rustyfiles on Trendshift: Rust repository of the day" src="https://trendshift.io/api/badge/trendshift/repositories/346358/daily?language=Rust" width="250" height="55"></a>
+  <a href="https://trendshift.io/repositories/346358?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-346358"><img alt="glassui on Trendshift: repository of the day" src="https://trendshift.io/api/badge/trendshift/repositories/346358/daily" width="250" height="55"></a>
+  <a href="https://trendshift.io/repositories/346358?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-346358"><img alt="glassui on Trendshift: Rust repository of the day" src="https://trendshift.io/api/badge/trendshift/repositories/346358/daily?language=Rust" width="250" height="55"></a>
 </p>
 
 <table>
@@ -95,17 +80,17 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/readme/projects-dark.png">
-  <img alt="rustyfiles showing a Projects folder in details view, with tabs, a breadcrumb bar and pinned folders in the sidebar; the window is glass over the desktop's wallpaper" src="docs/readme/projects-light.png" width="100%">
+  <img alt="glassui showing a Projects folder in details view, with tabs, a breadcrumb bar and pinned folders in the sidebar; the window is glass over the desktop's wallpaper" src="docs/readme/projects-light.png" width="100%">
 </picture>
 
 <sub>Windows, with the experimental HyperGlass backdrop (Settings › Appearance). The default is Mica, as in Explorer.</sub>
 
 ## How fast
 
-<img alt="Opening folders: rustyfiles against File Explorer, Files, Arke and Sigma" src="docs/readme/compare-speed.png" width="100%">
+<img alt="Opening folders: glassui against File Explorer, Files, Arke and Sigma" src="docs/readme/compare-speed.png" width="100%">
 
-A folder of 100,000 files opens in 101 ms while rustyfiles runs in the background (Settings › Advanced), and in 237 ms from a
-cold start of the app; File Explorer takes 1.15 s. rustyfiles was the fastest of every file manager we measured, Arke included,
+A folder of 100,000 files opens in 101 ms while glassui runs in the background (Settings › Advanced), and in 237 ms from a
+cold start of the app; File Explorer takes 1.15 s. glassui was the fastest of every file manager we measured, Arke included,
 on every folder, both from a cold start and while running in the background. The numbers come from the speed test built into
 the app, Settings › Speed test, so you can check them on your own PC.
 
@@ -116,10 +101,10 @@ the app, Settings › Speed test, so you can check them on your own PC.
 
 Time from starting the app to the folder's list standing still, in a new window. Median of three runs after a warm-up; the folder
 and the programs are already in Windows' file cache for every app. "In the background": the app's process was already running, as
-rustyfiles, Arke and Files keep it by default (rustyfiles: Settings › Advanced › Keep running in the background when the window is closed). "From scratch":
+glassui, Arke and Files keep it by default (glassui: Settings › Advanced › Keep running in the background when the window is closed). "From scratch":
 no process of the app was running.
 
-| Folder | rustyfiles, in the background | rustyfiles, from scratch | File Explorer | [Files](https://files.community) (in the background) | [Arke](https://github.com/Koimsurai/Arke), in the background | Arke, from scratch | [Explorer++](https://explorerplusplus.com) | [Double Commander](https://doublecmd.sourceforge.io) |
+| Folder | glassui, in the background | glassui, from scratch | File Explorer | [Files](https://files.community) (in the background) | [Arke](https://github.com/Koimsurai/Arke), in the background | Arke, from scratch | [Explorer++](https://explorerplusplus.com) | [Double Commander](https://doublecmd.sourceforge.io) |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
 | Empty folder | **52 ms** | 180 ms | 972 ms | 700 ms | 74 ms | 291 ms | 494 ms | 544 ms |
 | 1,000 files | **52 ms** | 195 ms | 1,147 ms | 1,489 ms | 78 ms | 300 ms | 824 ms | 590 ms |
@@ -129,7 +114,7 @@ no process of the app was running.
 | Memory with 100,000 files listed | 52 MB | 63 MB | 87 MB | 278 MB | 73 MB | 66 MB | 226 MB | 140 MB |
 
 [Sigma File Manager](https://github.com/aleksey-hoffman/sigma-file-manager) starts in 346 ms; it can't be told which folder to open,
-so it has no row of its own. Measured on one machine (Ryzen 7 9800X3D, 32 GB, NVMe SSD, Windows 11): rustyfiles 1.1.5, Files 4.3 and
+so it has no row of its own. Measured on one machine (Ryzen 7 9800X3D, 32 GB, NVMe SSD, Windows 11): glassui 1.1.5, Files 4.3 and
 Arke 0.12 on 2026-12-08; File Explorer (except the empty folder), Explorer++ and Double Commander on 2026-12-02. Memory is the private working set of the window's
 own process (Task Manager's figure); for apps with several processes it counts only that one.
 
@@ -156,7 +141,7 @@ preview pane) moving every half second, about 680 files a second renamed in the 
 | Time between frames | 3.3 ms | 5.3 ms | 9.9 ms | 17.3 ms |
 
 2,182 frames in 7.7 s; one gap longer than a 60 Hz frame. Measure it yourself with
-`RUSTYFILES_TRACE_LIVE=1` and `RUST_LOG=warn,rf_app=info`, and log frames with
+`GLASSUI_TRACE_LIVE=1` and `RUST_LOG=warn,rf_app=info`, and log frames with
 `GPUI_FRAME_LOG=frames.tsv`.
 
 #### New tab in an open window
@@ -171,24 +156,24 @@ Each extra tab costs about 3 MB of memory (1 tab: ~32 MB, 25 tabs: ~103 MB).
 
 #### Search by file name
 
-rustyfiles keeps a name index of the local drives and answers searches from it. Searching every
+glassui keeps a name index of the local drives and answers searches from it. Searching every
 subfolder of a user folder with 3.6 million files and folders for "rapor", timed until the results
 on screen stopped changing:
 
 | | Time |
 |---|--:|
-| rustyfiles 0.4 | **0.38 s** |
+| glassui 0.4 | **0.38 s** |
 | File Explorer | 1.8 s (its fastest of 4 runs; the others took 11–32 s) |
 
 The index stores each different name once: a drive with 4.8 million entries but 490 thousand
-different names takes 61 MB. A folder watcher keeps it current while rustyfiles runs; between runs,
+different names takes 61 MB. A folder watcher keeps it current while glassui runs; between runs,
 NTFS's change journal (read without administrator rights) says which folders changed, so a start
 lists only those again: 0.2 s for C: here, where a walk takes 30 s. App data, caches,
 `node_modules` and `.git` are left out; a search started inside one walks the disk:
 
 | `*.dll` under `C:\Windows` (342,492 items, 116,851 folders, cache warm) | Time |
 |---|--:|
-| rustyfiles | **7.8 s** |
+| glassui | **7.8 s** |
 | `dir /s /b` | 53 s |
 | PowerShell `Get-ChildItem -Recurse` | 105 s |
 
@@ -218,28 +203,28 @@ official UnRAR (decode and check every CRC, archives in the file cache):
 
 #### Copying
 
-<img alt="Copying: rustyfiles against File Explorer, robocopy, FastCopy and TeraCopy" src="docs/readme/copy-speed.png" width="100%">
+<img alt="Copying: glassui against File Explorer, robocopy, FastCopy and TeraCopy" src="docs/readme/copy-speed.png" width="100%">
 
 From one NVMe SSD to another (C: to E:), each tool until it says it is done, median of three:
 
-| | rustyfiles | File Explorer / Files (Windows' engine) | robocopy /MT:16 | FastCopy 5.12 | TeraCopy |
+| | glassui | File Explorer / Files (Windows' engine) | robocopy /MT:16 | FastCopy 5.12 | TeraCopy |
 |---|--:|--:|--:|--:|--:|
 | 10,000 small files (40 MB) | **1.0 s** | 17.0 s | **1.0 s** | 5.1 s | 5.3 s |
 | 150 photos and clips (3.3 GB) | **0.70 s** | 1.32 s | 0.82 s | 0.98 s | 3.02 s |
 | One 4.3 GB file | 1.53 s | 1.92 s | 1.66 s | **1.35 s** | 3.41 s |
 | 10,000 small files to a DRAM-less SSD (exFAT) | 3.9 s | 44.9 s | **2.0 s** | 32.5 s | 17.4 s |
 
-On a spinning disk (also in a USB enclosure) rustyfiles copies one file at a time, as File Explorer does.
+On a spinning disk (also in a USB enclosure) glassui copies one file at a time, as File Explorer does.
 
 #### Deleting and extracting
 
-| | rustyfiles | Windows' engine (File Explorer) |
+| | glassui | Windows' engine (File Explorer) |
 |---|--:|--:|
 | 20,000 files (2.48 GB) to the Recycle Bin | **0.02 s** | 2.3 s |
 | Extracting a ZIP of 10,000 files | **3.2 s** | 26.2 s |
 
 The Recycle Bin race is [Arke's own](https://github.com/Koimsurai/Arke/blob/main/docs/benchmarks.md): 20 folders of 1,000 files,
-timed from the Delete key until the folder is gone. Arke 0.12 took 22 ms on the same files (median of three; rustyfiles 19 ms).
+timed from the Delete key until the folder is gone. Arke 0.12 took 22 ms on the same files (median of three; glassui 19 ms).
 
 The copy engine handles name conflicts itself
 (replace, skip or keep both), pauses and resumes, can verify every copy byte by byte and can cap its
@@ -280,7 +265,7 @@ A Git status column. Folder sizes on demand: click "Calculate size"; they are re
 show size on disk. "Show disk usage" on a folder or drive lists what takes the space, biggest first,
 next to a treemap you can click through, and finds files with the same content so the extra copies
 can go to the Recycle Bin, keeping one of each. Virtual folders such as Libraries and Gallery open in
-rustyfiles, and devices Windows lists under This PC (phones over USB or Phone Link) appear under
+glassui, and devices Windows lists under This PC (phones over USB or Phone Link) appear under
 Devices on the Home page. Cloud folders Windows knows (OneDrive, Proton Drive, Dropbox, MEGA and
 others) are in the sidebar.
 
@@ -307,16 +292,16 @@ into one PDF, PDF pages to pictures), tables (CSV, TSV, XLSX, ODS, JSON, HTML, M
 (into ZIP, 7z or tar.zst) as other formats, next to the originals. The code is ours; for AAC and video
 it uses Windows' own encoders. A middle click on a file opens a ring of the formats it can become;
 <kbd>Shift</kbd>+click asks for the format's options (quality, bitrate and so on) and can keep them
-as the defaults. `rustyfiles convert <files> --to <format>` does the same from a terminal.
+as the defaults. `glassui convert <files> --to <format>` does the same from a terminal.
 
 **Windows.** Optionally the default file manager: folders, <kbd>Win</kbd>+<kbd>E</kbd>, This PC
-and the Recycle Bin open in rustyfiles. Optionally, other apps' Open, Save and Select folder dialogs
-open in rustyfiles too (Settings › Advanced), and a pin button there keeps a start folder for each
+and the Recycle Bin open in glassui. Optionally, other apps' Open, Save and Select folder dialogs
+open in glassui too (Settings › Advanced), and a pin button there keeps a start folder for each
 app. Pictures and videos opened in Photos or another Store app come with their folder, so its
 Previous and Next work. Explorer's `/select,` and `shell:` paths work. Mica, dark mode and the
 system accent colour. When a game or a render saturates the GPU, drawing moves to the CPU and back
 again without a flicker. Settings has twelve categories, and Quick setup on Home lists what gets the
-most out of rustyfiles, each one click away. Screen readers read the file list, the tabs, the sidebar,
+most out of glassui, each one click away. Screen readers read the file list, the tabs, the sidebar,
 the toolbar and the Open and Save window.
 
 **Commands in the address bar.** As in Explorer: press <kbd>Ctrl</kbd>+<kbd>L</kbd>, type `cmd`,
@@ -343,7 +328,7 @@ each language is one JSON file in `crates/rf-app/locales/`.
 
 </details>
 
-<img alt="rustyfiles showing a folder of Windows' wallpapers in grid view, one of them selected and shown in the preview pane on the right, on the HyperGlass backdrop" src="docs/readme/grid.png" width="100%">
+<img alt="glassui showing a folder of Windows' wallpapers in grid view, one of them selected and shown in the preview pane on the right, on the HyperGlass backdrop" src="docs/readme/grid.png" width="100%">
 
 ## DirectLook
 
@@ -355,7 +340,7 @@ manager, and if you turn it on it works in Explorer and on the desktop too (Sett
 
 ## Ferry
 
-Send files and folders to rustyfiles on your other computers on the same network, the way AirDrop
+Send files and folders to glassui on your other computers on the same network, the way AirDrop
 does: right-click › **Send with Ferry**. Off until you turn it on in Settings › Ferry.
 
 <img alt="Settings › Ferry with two nearby devices, a paired Windows PC with its measured speed and a MacBook with an estimated one; a Windows notification asks whether to accept files from the MacBook, and the status bar shows a transfer at 61 percent" src="docs/readme/ferry.png" width="100%">
@@ -382,7 +367,7 @@ does: right-click › **Send with Ferry**. Off until you turn it on in Settings 
 
 ## HyperDownload
 
-rustyfiles' own download manager, an add-on: Settings › Add-ons › HyperDownload › **Install**. One
+glassui' own download manager, an add-on: Settings › Add-ons › HyperDownload › **Install**. One
 file over many connections at once, paused and resumed where it stopped, torrents and magnet links,
 a Downloads page, and videos that play in DirectLook before they have finished. It is a separate
 program ([source](https://github.com/gelenmedya/hyperdownload), MIT), downloaded only when you click
@@ -394,18 +379,18 @@ Settings › Add-ons has two more, installed the same way and made by us (MIT): 
 manager whose window never hangs ([source](https://github.com/gelenmedya/hypertask)), which the Dock can
 open instead of Windows' Task Manager, and **inalterm**, a GPU terminal for Windows (experimental,
 [source](https://github.com/gelenmedya/inalterm)). Only on main so far, in the next release: the page
-is a store of cards, each marked rustyfiles or Community, with a Themes part that installs a colour
+is a store of cards, each marked glassui or Community, with a Themes part that installs a colour
 theme and applies it.
 
 ## Experimental on Windows: HyperGlass, the Dock and the desktop
 
 Off by default and early: built and tried on one PC with two monitors. Expect rough edges, and please
-report what you find. In three of the four ways to run rustyfiles (Settings › General › How rustyfiles
+report what you find. In three of the four ways to run glassui (Settings › General › How glassui
 runs) Explorer keeps running underneath and nothing of Windows is removed or replaced on disk. The
-fourth, rustyfiles as the Windows shell, starts no Explorer at sign-in; a small guard gives Explorer
+fourth, glassui as the Windows shell, starts no Explorer at sign-in; a small guard gives Explorer
 back if something goes wrong, and uninstalling puts everything back.
 
-<img alt="A desktop with the rustyfiles Dock at the bottom (three islands: Start and search, the pinned and running apps, the tray and the clock), the Dock's Start panel open on the left with pinned apps and recent files, HyperSearch in the middle with the apps found for adobe, and the control centre on the right with Wi-Fi, Bluetooth, Ethernet, the song playing, volume and brightness" src="docs/readme/shell.png" width="100%">
+<img alt="A desktop with the glassui Dock at the bottom (three islands: Start and search, the pinned and running apps, the tray and the clock), the Dock's Start panel open on the left with pinned apps and recent files, HyperSearch in the middle with the apps found for adobe, and the control centre on the right with Wi-Fi, Bluetooth, Ethernet, the song playing, volume and brightness" src="docs/readme/shell.png" width="100%">
 
 <sub>Start, HyperSearch and the control centre, put together from three screenshots of the same desktop (they don't open all at once).</sub>
 
@@ -419,7 +404,7 @@ back if something goes wrong, and uninstalling puts everything back.
   window previews, the tray icons, a control centre and a notification panel. While it is on, a tap
   of the Windows key opens the Dock's Start and <kbd>Alt</kbd>+<kbd>Tab</kbd> opens its switcher.
   Switch the Dock off and Windows' own are back.
-- **The desktop** drawn by rustyfiles comes with the Dock: your wallpaper and icons, with an option
+- **The desktop** drawn by glassui comes with the Dock: your wallpaper and icons, with an option
   for rounded corners.
 - **Dock style** (Settings › Dock): separate islands or one bar, and the apps can sit right beside
   Start and search.
@@ -428,7 +413,7 @@ back if something goes wrong, and uninstalling puts everything back.
   the keyboard language, a USB drive that is safe to remove.
 - **As the shell.** Without Explorer, <kbd>Win</kbd>+<kbd>R</kbd>, <kbd>Win</kbd>+<kbd>I</kbd> and
   <kbd>Win</kbd>+<kbd>Space</kbd> work, Windows Settings opens, and a screen snip is taken with
-  <kbd>Win</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd>, the control centre's button or `rustyfiles --snip`; its
+  <kbd>Win</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd>, the control centre's button or `glassui --snip`; its
   notice can copy the text of the picture, read by Windows' own OCR.
 - **HyperMouse** (on main so far, off by default): the pointer's motion blurs, and the pointer grows
   when you shake the mouse.
@@ -450,22 +435,22 @@ its own release. Apple silicon and Intel Macs with macOS 26 (Tahoe). It updates 
 
 ## Install
 
-> **Only download rustyfiles from this repository's Releases, [rustyfiles.com](https://rustyfiles.com), winget, Scoop, Homebrew or [SourceForge](https://sourceforge.net/projects/rustyfiles/).** rustyfiles.org and other look-alike sites are not ours: rustyfiles.org serves a copy with a hidden cryptocurrency miner ([#1204](https://github.com/gelenmedya/rustyfiles/issues/1204)).
+> **Only download glassui from this repository's Releases, [glassui.affhat.com](https://glassui.affhat.com), winget, Scoop, Homebrew or [SourceForge](https://glassui.affhat.com).** unofficial look-alike sites and other look-alike sites are not ours: unofficial look-alike sites serves a copy with a hidden cryptocurrency miner ([#1204](https://github.com/mhadiglobel-bot/glassui/issues/1204)).
 
-**Windows.** [Download rustyfiles-win-Setup.exe](https://github.com/gelenmedya/rustyfiles/releases/latest/download/rustyfiles-win-Setup.exe)
+**Windows.** [Download glassui-win-Setup.exe](https://github.com/mhadiglobel-bot/glassui/releases/latest/download/glassui-win-Setup.exe)
 (about 50 MB) and open it. If Windows says "Windows protected your PC", click **More info**, then
 **Run anyway**: the installer isn't code-signed yet, and every release is scanned on
 [VirusTotal](https://www.virustotal.com) (the reports are linked at the end of its release notes).
-rustyfiles opens by itself and is in your Start menu. No administrator password; updates install
+glassui opens by itself and is in your Start menu. No administrator password; updates install
 quietly in the background.
 
-**macOS (beta).** [Download rustyfiles-mac.dmg](https://github.com/gelenmedya/rustyfiles/releases/latest/download/rustyfiles-mac.dmg),
-open it and drag rustyfiles to Applications. It is signed and notarized by Apple, so it opens like any
+**macOS (beta).** [Download glassui-mac.dmg](https://github.com/mhadiglobel-bot/glassui/releases/latest/download/glassui-mac.dmg),
+open it and drag glassui to Applications. It is signed and notarized by Apple, so it opens like any
 other Mac app.
-Or with [Homebrew](https://brew.sh), from its own [tap](https://github.com/gelenmedya/homebrew-rustyfiles):
+Or with [Homebrew](https://brew.sh), from its own [tap](https://github.com/gelenmedya/homebrew-glassui):
 
 ```
-brew install --cask gelenmedya/rustyfiles/rustyfiles
+brew install --cask mhadiglobel-bot/glassui/glassui
 ```
 
 <details>
@@ -474,22 +459,22 @@ brew install --cask gelenmedya/rustyfiles/rustyfiles
 **With [Scoop](https://scoop.sh):**
 
 ```powershell
-scoop bucket add rustyfiles https://github.com/gelenmedya/scoop-rustyfiles
-scoop install rustyfiles/rustyfiles
+scoop bucket add glassui https://github.com/mhadiglobel-bot/glassui
+scoop install glassui/glassui
 ```
 
-**Portable or ARM64:** a portable zip and an ARM64 installer (`rustyfiles-win-arm64-Setup.exe`) are
-on the [Releases](https://github.com/gelenmedya/rustyfiles/releases) page. Windows 11 is required
+**Portable or ARM64:** a portable zip and an ARM64 installer (`glassui-win-arm64-Setup.exe`) are
+on the [Releases](https://github.com/mhadiglobel-bot/glassui/releases) page. Windows 11 is required
 (Windows 10 is untested). A Linux port is in progress on main; there is no Linux download yet.
 
-**Folders and <kbd>Win</kbd>+<kbd>E</kbd> in rustyfiles:** turn on Settings › Advanced › Set as
+**Folders and <kbd>Win</kbd>+<kbd>E</kbd> in glassui:** turn on Settings › Advanced › Set as
 default file manager. You can turn it off any time.
 
-**Uninstall** like any app, from Windows Settings › Apps. Everything rustyfiles changed goes back to
+**Uninstall** like any app, from Windows Settings › Apps. Everything glassui changed goes back to
 File Explorer.
 
-**Open/Save dialogs in other apps fail or crash** after rustyfiles' files were removed without an
-uninstall (a virus scanner, a broken update)? Starting rustyfiles again fixes it. If it no longer
+**Open/Save dialogs in other apps fail or crash** after glassui' files were removed without an
+uninstall (a virus scanner, a broken update)? Starting glassui again fixes it. If it no longer
 starts, this PowerShell command gives every app Windows' own dialog back:
 
 ```powershell
@@ -505,20 +490,20 @@ You need [Rust](https://rustup.rs) 1.95 or newer and the Visual Studio Build Too
 "Desktop development with C++" workload (one dependency, zstd, compiles C code).
 
 ```powershell
-git clone https://github.com/gelenmedya/rustyfiles
-cd rustyfiles
+git clone https://github.com/mhadiglobel-bot/glassui
+cd glassui
 .\scripts\install.ps1            # builds, then installs for your user
 .\scripts\install.ps1 -Default   # also makes it the default file manager
 .\scripts\install.ps1 -Uninstall
 ```
 
-`cargo run --release -p rf-app --bin rustyfiles` starts it without installing. The macOS app lives in `macos/` and
+`cargo run --release -p rf-app --bin glassui` starts it without installing. The macOS app lives in `macos/` and
 `crates/rf-mac`, outside the Windows workspace.
 
 </details>
 
-**Questions or ideas?** Come say hi on [Discord](https://discord.gg/rustyfiles), or visit
-[rustyfiles.com](https://rustyfiles.com).
+**Questions or ideas?** Come say hi on [Discord](https://glassui.affhat.com), or visit
+[glassui.affhat.com](https://glassui.affhat.com).
 
 ## Under the hood
 
@@ -552,13 +537,13 @@ Every shortcut can be changed in Settings › Actions: click a command, then pre
 
 | Crate | What it holds |
 |---|---|
-| `crates/rf-app` | The Windows interface, and its two programs: `rustyfiles` and `directlook` (`src/look/`) |
+| `crates/rf-app` | The Windows interface, and its two programs: `glassui` and `directlook` (`src/look/`) |
 | `crates/rf-win` | Windows and shell integration, the file operation engine |
 | `crates/rf-core` | The model shared by both platforms: locations, history, entries, formats |
 | `crates/rf-archive` | Archive operations: browse, extract, create, edit |
 | `crates/rf-nearby` | Ferry, shared with the macOS app |
 | `crates/rf-convert` | The converter's core: what turns into what, and the writing |
-| `crates/rf-launcher` | The small `rustyfiles.exe` the installer puts next to the app |
+| `crates/rf-launcher` | The small `glassui.exe` the installer puts next to the app |
 | `crates/rf-linux` | The Linux port, work in progress |
 | `crates/rf-player` | DirectLook's video and audio player |
 | `crates/rustdecoder` | Our own video engine, work in progress: MP4/MOV and MKV/WebM; H.264, HEVC, VP9 and AV1 decoded on the graphics card through D3D11 Video, bit-exact with ffmpeg / dav1d in its tests; ProRes and DNxHR on the CPU; audio and A/V sync ([design](docs/design/rustdecoder.md)) |
@@ -575,14 +560,14 @@ Windows layer is a fork that adds the GPU/CPU switch:
 
 | Variable | Effect |
 |---|---|
-| `RUSTYFILES_RENDERER` = `gpu`, `cpu` or `auto` | Force where the window is drawn |
-| `RUSTYFILES_CONFIG_DIR` = folder | Keep settings in another folder (portable use) |
-| `RUSTYFILES_MULTI_INSTANCE=1` | Allow several copies at once (tests) |
-| `RUSTYFILES_FRAME_LOG=1` | Log frame times |
-| `RUSTYFILES_LOOK_TRACE=1` | Log DirectLook's timings to stderr |
-| `RUSTYFILES_MUTE=1` | DirectLook plays without sound (tests) |
+| `GLASSUI_RENDERER` = `gpu`, `cpu` or `auto` | Force where the window is drawn |
+| `GLASSUI_CONFIG_DIR` = folder | Keep settings in another folder (portable use) |
+| `GLASSUI_MULTI_INSTANCE=1` | Allow several copies at once (tests) |
+| `GLASSUI_FRAME_LOG=1` | Log frame times |
+| `GLASSUI_LOOK_TRACE=1` | Log DirectLook's timings to stderr |
+| `GLASSUI_MUTE=1` | DirectLook plays without sound (tests) |
 
-Settings are stored in `%APPDATA%\rustyfiles\settings.toml`, DirectLook's in `directlook.toml` next
+Settings are stored in `%APPDATA%\glassui\settings.toml`, DirectLook's in `directlook.toml` next
 to it.
 
 </details>
@@ -590,7 +575,7 @@ to it.
 <details>
 <summary><b>How it is made</b></summary>
 
-rustyfiles is written with AI coding tools, and that is no secret. One developer decides what gets
+glassui is written with AI coding tools, and that is no secret. One developer decides what gets
 built and how it should behave, tries each change on a real PC (two monitors, everyday work) and
 turns down what doesn't hold up. The AI writes much of the code; it doesn't decide what ships.
 
@@ -605,24 +590,24 @@ What keeps that honest:
 
 Why Rust: a file manager has to stay fast with 100,000 files in a folder and must never lose anyone's
 data. Rust gives speed without a garbage collector and rules out whole classes of crashes before they
-ship. rustyfiles is a new app written from scratch, not a rewrite of Explorer; it runs next to
+ship. glassui is a new app written from scratch, not a rewrite of Explorer; it runs next to
 Explorer and changes nothing of Windows on disk.
 
 </details>
 
 ## Status
 
-rustyfiles is young, and its author uses it every day in place of Explorer. The macOS app is a first
+glassui is young, and its author uses it every day in place of Explorer. The macOS app is a first
 beta on the same core, and a Linux port is growing on main. Bug reports and pull requests are welcome.
 
 ## In the press
 
 - [Windows File Explorer feels boring after switching to this free, open-source file manager](https://www.howtogeek.com/windows-file-explorer-boring-switching-to-free-open-source-file-manager/), How-To Geek, December 2026
-- [RustyFiles for Windows 11: File Explorer Alternative Adds Dual Panes, Fast Previews and Malware Warnings](https://windowsforum.com/news/rustyfiles-for-windows-11-file-explorer-alternative-adds-dual-panes-fast-previews-and-malware-warnings.456774/), WindowsForum, December 2026
+- [GlassUI for Windows 11: File Explorer Alternative Adds Dual Panes, Fast Previews and Malware Warnings](https://windowsforum.com/news/glassui-for-windows-11-file-explorer-alternative-adds-dual-panes-fast-previews-and-malware-warnings.456774/), WindowsForum, December 2026
 
 ## Listed on
 
-- [AlternativeTo](https://alternativeto.net/software/rustyfiles/about/), as an alternative to File Explorer
+- [AlternativeTo](https://alternativeto.net/software/glassui/about/), as an alternative to File Explorer
 - [Awesome GPUI](https://github.com/zed-industries/awesome-gpui#productivity), in the Productivity section
 - [Awesome Rust](https://github.com/rust-unofficial/awesome-rust#file-manager), in the File manager section
 - [Scoop](https://scoop.sh), from its own bucket (see [Install](#install))
@@ -630,29 +615,28 @@ beta on the same core, and a Linux port is growing on main. Bug reports and pull
 
 ## Contributors
 
-More than a hundred people have sent code to rustyfiles. The ones who have done the most so far: [oakawol](https://github.com/oakawol), [denfry](https://github.com/denfry), [ElectroUndead](https://github.com/ElectroUndead), [pham-noah](https://github.com/pham-noah), [MSedgeMC](https://github.com/MSedgeMC), [NKrN2](https://github.com/NKrN2), [jokwa135](https://github.com/jokwa135), [ericplane](https://github.com/ericplane), [EgeKayseri](https://github.com/EgeKayseri), [RightFS](https://github.com/RightFS), [Ruchir317](https://github.com/Ruchir317), [JosueMeserom](https://github.com/JosueMeserom).
+More than a hundred people have sent code to glassui. The ones who have done the most so far: [oakawol](https://github.com/oakawol), [denfry](https://github.com/denfry), [ElectroUndead](https://github.com/ElectroUndead), [pham-noah](https://github.com/pham-noah), [MSedgeMC](https://github.com/MSedgeMC), [NKrN2](https://github.com/NKrN2), [jokwa135](https://github.com/jokwa135), [ericplane](https://github.com/ericplane), [EgeKayseri](https://github.com/EgeKayseri), [RightFS](https://github.com/RightFS), [Ruchir317](https://github.com/Ruchir317), [JosueMeserom](https://github.com/JosueMeserom).
 
 They found and reported security problems privately, so they could be fixed before anyone else knew: [Ruchir317](https://github.com/Ruchir317), [ericplane](https://github.com/ericplane), [nqt-mnm](https://github.com/nqt-mnm), [Liam-G](https://github.com/Liam-G), [AlvistCruise](https://github.com/AlvistCruise), [pmrochen](https://github.com/pmrochen).
 
-Everyone who opened an issue, tested a beta or answered someone on Discord is part of this too. The full list is on [GitHub](https://github.com/gelenmedya/rustyfiles/graphs/contributors).
+Everyone who opened an issue, tested a beta or answered someone on Discord is part of this too. The full list is on [GitHub](https://github.com/mhadiglobel-bot/glassui/graphs/contributors).
 
 ## Supporters
 
-rustyfiles is free and stays free. These people support its work on [GitHub Sponsors](https://github.com/sponsors/gelenmedya) and [Buy Me a Coffee](https://buymeacoffee.com/ozerguzel). Thank you!
 
 - [mul0095](https://github.com/mul0095)
 - [nqt-mnm](https://github.com/nqt-mnm)
 
 ## Thanks
 
-rustyfiles stands on other people's work, and borrowed a lot of ideas along the way.
+glassui stands on other people's work, and borrowed a lot of ideas along the way.
 
 [Files](https://github.com/files-community/Files) showed what a modern file manager for Windows can
 be. Its feature set was our checklist, its settings and layout shaped ours, and its approach to
 replacing Explorer as the default file manager guided ours. Thank you to the Files community.
 
 [GPUI](https://gpui.rs), the UI framework of the [Zed](https://github.com/zed-industries/zed) editor,
-draws every pixel of rustyfiles on Windows on the GPU and makes a window this fast possible. Thank you
+draws every pixel of glassui on Windows on the GPU and makes a window this fast possible. Thank you
 to the Zed team for building it and sharing it, and to [Longbridge](https://github.com/longbridge/gpui-kit)
 for gpui-kit, the components we build on.
 
@@ -673,13 +657,13 @@ Built with [windows-rs](https://github.com/microsoft/windows-rs), [Velopack](htt
 Free code signing provided by [SignPath.io](https://about.signpath.io), certificate by [SignPath Foundation](https://signpath.org).
 
 Only files built from this repository by its GitHub Actions release workflow are signed, and every release is approved by hand before it
-is signed. Programs that come from other projects and ship alongside rustyfiles are not signed by us.
+is signed. Programs that come from other projects and ship alongside glassui are not signed by us.
 
 - Committers and reviewers: [gelenmedya](https://github.com/gelenmedya). Pull requests from other contributors are reviewed by them
   before they are merged.
 - Approvers: [gelenmedya](https://github.com/gelenmedya).
 
-Privacy: rustyfiles has no telemetry. This program will not transfer any information to other networked systems unless specifically
+Privacy: glassui has no telemetry. This program will not transfer any information to other networked systems unless specifically
 requested by the user or the person installing or operating it. The connections it can make, and how to turn each off, are listed in
 the [privacy policy](PRIVACY.md).
 

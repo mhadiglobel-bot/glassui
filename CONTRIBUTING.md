@@ -1,12 +1,12 @@
-# Contributing to rustyfiles
+# Contributing to glassui
 
-Thanks for wanting to help! rustyfiles has had pull requests from more than thirty people in its
+Thanks for wanting to help! glassui has had pull requests from more than thirty people in its
 first month; here is what makes yours easy to take.
 
 ## Where to start
 
-- **Bugs and requests:** [open an issue](https://github.com/gelenmedya/rustyfiles/issues/new/choose).
-  Ideas and questions go to [Discussions](https://github.com/gelenmedya/rustyfiles/discussions).
+- **Bugs and requests:** [open an issue](https://github.com/mhadiglobel-bot/glassui/issues/new/choose).
+  Ideas and questions go to [Discussions](https://github.com/mhadiglobel-bot/glassui/discussions).
 - **Security problems:** never in public: see [SECURITY.md](SECURITY.md).
 - **Something to work on:** any open issue is fair game. If it is big, say in the issue that you
   are on it, so two people don't build the same thing.
@@ -17,15 +17,15 @@ You need [Rust](https://rustup.rs) (stable) and, on Windows, the Visual Studio B
 "Desktop development with C++" workload.
 
 ```
-cargo run --release -p rf-app --bin rustyfiles   # run it
+cargo run --release -p rf-app --bin glassui   # run it
 cargo test -p rf-app -p rf-win -p rf-core        # the main test suites
 ```
 
 Try your change in a copy that does not touch your own settings:
 
 ```
-$env:RUSTYFILES_CONFIG_DIR = "$env:TEMP\rf-test"; $env:RUSTYFILES_MULTI_INSTANCE = "1"
-cargo run -p rf-app --bin rustyfiles -- C:\some\folder
+$env:GLASSUI_CONFIG_DIR = "$env:TEMP\rf-test"; $env:GLASSUI_MULTI_INSTANCE = "1"
+cargo run -p rf-app --bin glassui -- C:\some\folder
 ```
 
 The macOS app (`macos/`, `crates/rf-mac`) is built on a Mac only; it is not part of the Windows
@@ -51,7 +51,6 @@ Working with an AI coding tool? Point it at [AGENTS.md](AGENTS.md) first: the sa
   pass.
 
 Once a pull request of yours is merged, you can take the Contributor role on our
-[Discord](https://discord.gg/rustyfiles): connect GitHub to your Discord account, then server name ›
 Linked Roles › Contributor.
 
 ## Texts in the interface
@@ -63,5 +62,5 @@ runs the translations for the other languages (`scripts/i18n_*.py`).
 
 ## License
 
-rustyfiles is MIT licensed. By sending a pull request you agree that your contribution is released
+glassui is MIT licensed. By sending a pull request you agree that your contribution is released
 under the same license.

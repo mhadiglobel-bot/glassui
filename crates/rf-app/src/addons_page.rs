@@ -1,4 +1,4 @@
-//! Settings > Eklentiler, the store: the add-ons rustyfiles can install (`addons.rs`), each with its version, licence and source, and Install,
+//! Settings > Eklentiler, the store: the add-ons glassui can install (`addons.rs`), each with its version, licence and source, and Install,
 //! Update and Remove. The list is read when the page is first shown (and with "Yeniden dene" after a failure); an install runs on a
 //! thread of its own and says how far it is.
 //!
@@ -143,7 +143,7 @@ fn description(id: &str) -> Option<&'static str> {
 /// What the add-on does, at length: our own words for our own add-ons (in the user's language), else the list's.
 fn details(info: &AddonInfo) -> Option<String> {
     let own = match info.id.as_str() {
-        "hyperdownload" => Some(t!("Tarayıcının indirmelerini devralan indirme yöneticisi. Bir dosyayı birçok bağlantıya bölerek indirir; duraklatılan ya da kesilen indirme kaldığı yerden sürer. Torrent dosyalarını ve magnet bağlantılarını da indirir. İndirilenler rustyfiles'ın içinde, kendi sayfasında listelenir.")),
+        "hyperdownload" => Some(t!("Tarayıcının indirmelerini devralan indirme yöneticisi. Bir dosyayı birçok bağlantıya bölerek indirir; duraklatılan ya da kesilen indirme kaldığı yerden sürer. Torrent dosyalarını ve magnet bağlantılarını da indirir. İndirilenler glassui'ın içinde, kendi sayfasında listelenir.")),
         "hypertask" => Some(t!("Windows Görev Yöneticisi'nin yerine geçebilen görev yöneticisi: çalışan işlemleri ve hizmetleri listeler; işlemci, bellek, disk, ağ ve ekran kartı kullanımını gösterir.")),
         "inalterm" => Some(t!("Bir terminal: panelleri bölünebilir, yanında bir dosya ağacı vardır; HyperGlass zeminini ve Zed temalarını kullanır.")),
         _ => None,
@@ -156,7 +156,7 @@ fn usage(info: &AddonInfo) -> Option<String> {
     let own = match info.id.as_str() {
         "hyperdownload" => Some(t!("Kurulunca kenar çubuğuna HyperDownload satırı gelir; indirmeler orada görünür. Tarayıcıdan indirme alması için aşağıdaki tarayıcı uzantısını tarayıcınıza yükleyin. İndirme klasörünü ve sayfanın sekmede mi ayrı pencerede mi açılacağını aşağıdaki ayarlardan seçersiniz.")),
         "hypertask" => Some(t!("Aç düğmesiyle ya da Başlat menüsünden başlatılır; isterseniz masaüstüne kısayolu konur. Aşağıdaki ayar açıkken Dock'un sağ tık menüsündeki ve Başlat'taki Görev Yöneticisi de HyperTask'ı açar.")),
-        "inalterm" => Some(t!("Aç düğmesiyle ya da Başlat menüsünden başlatılır. Kuruluyken rustyfiles'ın terminal seçiminde de yer alır: \"Terminalde aç\" komutu klasörü inalterm'de açabilir.")),
+        "inalterm" => Some(t!("Aç düğmesiyle ya da Başlat menüsünden başlatılır. Kuruluyken glassui'ın terminal seçiminde de yer alır: \"Terminalde aç\" komutu klasörü inalterm'de açabilir.")),
         _ => None,
     };
     own.map(str::to_string).or_else(|| info.usage.clone()).filter(|t| !t.trim().is_empty())
@@ -300,8 +300,8 @@ pub fn update_waiting() -> Option<String> {
     WAITING.lock().ok()?.first().map(|i| format!("{} {}", i.name, i.version))
 }
 
-/// Starts the background checks for add-on updates. (A test copy with its own `RUSTYFILES_CONFIG_DIR` has its own add-ons there,
-/// so it checks and updates only those; `RUSTYFILES_ADDONS_MANIFEST` gives it a list of its own.)
+/// Starts the background checks for add-on updates. (A test copy with its own `GLASSUI_CONFIG_DIR` has its own add-ons there,
+/// so it checks and updates only those; `GLASSUI_ADDONS_MANIFEST` gives it a list of its own.)
 pub fn start_checks(cx: &mut App) {
     cx.spawn(async move |cx| {
         cx.background_executor().timer(std::time::Duration::from_secs(30)).await;
@@ -646,7 +646,7 @@ fn decode_logo(bytes: &[u8], url: &str) -> Option<Arc<RenderImage>> {
     Some(Arc::new(RenderImage::new(vec![image::Frame::new(buf)])))
 }
 
-/// Whether an add-on has settings of its own in rustyfiles (its card gets a "Settings" button).
+/// Whether an add-on has settings of its own in glassui (its card gets a "Settings" button).
 fn has_settings(id: &str) -> bool {
     id == crate::hyperdownload::ID || id == "hypertask"
 }
@@ -779,10 +779,10 @@ pub(crate) fn pill(p: &Palette, icon: Option<L>, text: impl Into<SharedString>, 
         .into_any_element()
 }
 
-/// The maker's badge: "rustyfiles" (accent) or "Community · author" (neutral).
+/// The maker's badge: "glassui" (accent) or "Community · author" (neutral).
 pub(crate) fn maker_badge(p: &Palette, maker: addons::Maker, author: Option<&str>) -> AnyElement {
     match maker {
-        addons::Maker::Rustyfiles => pill(p, Some(L::BadgeCheck), "rustyfiles", true),
+        addons::Maker::GlassUI => pill(p, Some(L::BadgeCheck), "glassui", true),
         addons::Maker::Community => {
             let who = author.map(str::trim).filter(|a| !a.is_empty());
             let text = match who {
@@ -1028,7 +1028,7 @@ fn addon_row(info: &AddonInfo, p: &Palette, cx: &mut App) -> AnyElement {
             let can_open = program.is_some();
             if let Some(exe) = program {
                 row = row.child(action(SharedString::from(format!("addon-open-{id}")), p, t!("Aç"), !update, move |_, cx| {
-                    // (the add-on takes rustyfiles' theme and language for its first frame: HyperTask's README)
+                    // (the add-on takes glassui' theme and language for its first frame: HyperTask's README)
                     let s = cx.global::<crate::settings::Settings>();
                     let theme = match s.theme {
                         crate::settings::ThemePref::System => "system",
@@ -1448,7 +1448,7 @@ pub fn page(p: &Palette, cx: &mut App) -> Vec<AnyElement> {
         v_flex()
             .pb_1()
             // (the page's title, "Eklenti mağazası", is the Settings shell's own)
-            .child(div().max_w(px(640.)).text_sm().text_color(p.text_secondary).child(t!("Eklentiler rustyfiles'a ayrı programlar olarak eklenir: yalnızca siz kurunca indirilir, rustyfiles'ın listesindeki parmak iziyle (SHA-256) denetlenir ve istediğiniz zaman kaldırılır.")))
+            .child(div().max_w(px(640.)).text_sm().text_color(p.text_secondary).child(t!("Eklentiler glassui'a ayrı programlar olarak eklenir: yalnızca siz kurunca indirilir, glassui'ın listesindeki parmak iziyle (SHA-256) denetlenir ve istediğiniz zaman kaldırılır.")))
             .into_any_element(),
     ];
     let st = state(cx);

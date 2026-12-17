@@ -50,8 +50,8 @@ fn remembered() -> Option<u32> {
 /// was measured with one window only. Every other kind of process (the dock, DirectLook, the Open/Save picker, previews) opens on
 /// the card, as before 0.8.6.
 pub fn before_app(main_window: bool) {
-    // (`RUSTYFILES_FAST_START=1|0` decides when set: the speed tests and the screen checks pin it either way)
-    let asked = match std::env::var("RUSTYFILES_FAST_START").ok().as_deref().map(str::trim) {
+    // (`GLASSUI_FAST_START=1|0` decides when set: the speed tests and the screen checks pin it either way)
+    let asked = match std::env::var("GLASSUI_FAST_START").ok().as_deref().map(str::trim) {
         Some("1") => true,
         Some("0") => false,
         _ => main_window && wanted(remembered()),

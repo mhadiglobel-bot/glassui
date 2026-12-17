@@ -3,10 +3,10 @@
 /.claude/
 .superpowers/
 /notes/
-/rustyfilescom/
+/glassuicom/
 /macos/.build/
 /macos/build/
-/macos/Sources/RustyFiles/Generated/
+/macos/Sources/GlassUI/Generated/
 /macos/Sources/rf_macFFI/include/
 /crates/rf-mac/target/
 /.agent-screenshots/

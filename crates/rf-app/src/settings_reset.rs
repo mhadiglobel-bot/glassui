@@ -3,7 +3,7 @@
 //! A page's reset puts the fields drawn on that page back to [`Settings::default`]'s values and leaves every other field as it
 //! is; the reset-all does the same for every field of every page. Two groups of fields are never touched by either, because
 //! they are not settings of the pages at all:
-//! - [`KEEP_ALWAYS`]: the run's own bookkeeping (what was offered or answered already, how often rustyfiles started, what the
+//! - [`KEEP_ALWAYS`]: the run's own bookkeeping (what was offered or answered already, how often glassui started, what the
 //!   tips have shown) and one-time migrations. Resetting them would only make a one-time notice or migration happen again.
 //! - [`KEEP_PRIVATE`]: this machine's own history (the last session's tabs and panes, the searches typed, the folders the
 //!   dialogs last opened in, the weather city, Ferry's name and inbox, the window placement). These are the fields

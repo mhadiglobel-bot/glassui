@@ -1,7 +1,7 @@
 //! Floating-point exceptions stay switched off, whatever other code in the process does.
 //!
 //! WHY (Discord, 2026-12-17, 1.2.2: "hovering Open with or Tags crashes the whole program"; no `crash.log`, and Windows' own record
-//! named `rustyfiles.exe` with exception code `0xc0000090`, a floating-point invalid operation). A program starts with these
+//! named `glassui.exe` with exception code `0xc0000090`, a floating-point invalid operation). A program starts with these
 //! exceptions masked: a calculation that goes wrong (zero by zero, the root of a negative number) gives a "not a number" and the
 //! code goes on, which is what every line of ours counts on. The mask is a setting of the THREAD, though, and code that Windows
 //! loads into a program may change it: an add-on of another program's right-click menu, a printer or scanner driver, anything

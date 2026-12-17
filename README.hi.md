@@ -14,7 +14,7 @@
 
 <p align="center"><sub>यह एक अनुवाद है; मुख्य संदर्भ अंग्रेज़ी <a href="README.md">README</a> है।</sub></p>
 
-<img alt="rustyfiles: Windows और macOS के लिए एक फ़ाइल प्रबंधक जो कभी हैंग नहीं होता। Rust में लिखा गया। 100,000 फ़ाइलों वाले फ़ोल्डर के ऊपर rustyfiles की विंडो के रूप में दिखाया गया है, जो 105 ms में खुली" src="docs/readme/cover.png" width="100%">
+<img alt="glassui: Windows और macOS के लिए एक फ़ाइल प्रबंधक जो कभी हैंग नहीं होता। Rust में लिखा गया। 100,000 फ़ाइलों वाले फ़ोल्डर के ऊपर glassui की विंडो के रूप में दिखाया गया है, जो 105 ms में खुली" src="docs/readme/cover.png" width="100%">
 
 <p align="center">
   <b>एक ऐसा फ़ाइल प्रबंधक जो कभी डिस्क की प्रतीक्षा नहीं करता।</b><br>
@@ -32,37 +32,35 @@
 </table>
 
 <p align="center">
-  <a href="https://github.com/gelenmedya/rustyfiles/releases/latest"><img alt="नवीनतम संस्करण" src="https://img.shields.io/github/v/release/gelenmedya/rustyfiles?label=download&labelColor=232326&color=ff6a1a"></a>
-  <a href="https://github.com/gelenmedya/rustyfiles/releases"><img alt="डाउनलोड" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgelenmedya%2Frustyfiles%2Fbadges%2Fdownloads.json"></a>
+  <a href="https://github.com/mhadiglobel-bot/glassui/releases/latest"><img alt="नवीनतम संस्करण" src="https://img.shields.io/github/v/release/mhadiglobel-bot/glassui?label=download&labelColor=232326&color=ff6a1a"></a>
+  <a href="https://github.com/mhadiglobel-bot/glassui/releases"><img alt="डाउनलोड" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmhadiglobel-bot%2Fglassui%2Fbadges%2Fdownloads.json"></a>
   <img alt="Windows 11, x64 और ARM64" src="https://img.shields.io/badge/Windows_11-x64_%7C_ARM64-3d3d44?labelColor=232326">
   <img alt="Apple silicon और Intel पर macOS 26, बीटा" src="https://img.shields.io/badge/macOS_26-Apple_silicon_and_Intel_(beta)-3d3d44?labelColor=232326">
-  <a href="https://github.com/gelenmedya/rustyfiles/releases/latest"><img alt="प्रत्येक संस्करण को VirusTotal पर स्कैन किया जाता है: रिपोर्ट इसके नोट्स के अंत में लिंक की गई हैं" src="https://img.shields.io/badge/VirusTotal-every_release_scanned-3d3d44?labelColor=232326"></a>
+  <a href="https://github.com/mhadiglobel-bot/glassui/releases/latest"><img alt="प्रत्येक संस्करण को VirusTotal पर स्कैन किया जाता है: रिपोर्ट इसके नोट्स के अंत में लिंक की गई हैं" src="https://img.shields.io/badge/VirusTotal-every_release_scanned-3d3d44?labelColor=232326"></a>
   <a href="LICENSE"><img alt="MIT लाइसेंस" src="https://img.shields.io/badge/license-MIT-3d3d44?labelColor=232326"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/gelenmedya/rustyfiles/releases/latest/download/rustyfiles-win-Setup.exe"><img alt="Windows के लिए डाउनलोड करें" src="https://img.shields.io/badge/Download_for_Windows-FF6A1A?style=for-the-badge&logo=windows11&logoColor=white"></a>
-  <a href="https://github.com/gelenmedya/rustyfiles/releases/latest/download/rustyfiles-mac.dmg"><img alt="macOS (बीटा) के लिए डाउनलोड करें" src="https://img.shields.io/badge/Download_for_macOS_(beta)-232326?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://github.com/mhadiglobel-bot/glassui/releases/latest/download/glassui-win-Setup.exe"><img alt="Windows के लिए डाउनलोड करें" src="https://img.shields.io/badge/Download_for_Windows-FF6A1A?style=for-the-badge&logo=windows11&logoColor=white"></a>
+  <a href="https://github.com/mhadiglobel-bot/glassui/releases/latest/download/glassui-mac.dmg"><img alt="macOS (बीटा) के लिए डाउनलोड करें" src="https://img.shields.io/badge/Download_for_macOS_(beta)-232326?style=for-the-badge&logo=apple&logoColor=white"></a>
   <br>
-  <a href="https://rustyfiles.com"><img alt="वेबसाइट" src="https://img.shields.io/badge/rustyfiles.com-232326?style=flat-square&logo=googlechrome&logoColor=white"></a>
-  <a href="https://discord.gg/K2banZ36zJ"><img alt="Discord से जुड़ें" src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white"></a>
-  <a href="https://github.com/sponsors/gelenmedya"><img alt="GitHub पर प्रायोजित करें" src="https://img.shields.io/badge/Sponsor-EA4AAA?style=flat-square&logo=githubsponsors&logoColor=white"></a>
-  <a href="https://www.buymeacoffee.com/ozerguzel"><img alt="मुझे एक कॉफ़ी पिलाएं" src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black"></a>
+  <a href="https://glassui.affhat.com"><img alt="वेबसाइट" src="https://img.shields.io/badge/glassui.affhat.com-232326?style=flat-square&logo=googlechrome&logoColor=white"></a>
+  <a href="https://glassui.affhat.com"><img alt="मुझे एक कॉफ़ी पिलाएं" src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black"></a>
   <br>
-  <sub>इसे एक अकेले व्यक्ति द्वारा विकसित किया जा रहा है। यदि rustyfiles आपका रोज़मर्रा का फ़ाइल प्रबंधक बन जाता है, तो किसी भी प्रकार का सहयोग मददगार होगा।</sub>
+  <sub>इसे एक अकेले व्यक्ति द्वारा विकसित किया जा रहा है। यदि glassui आपका रोज़मर्रा का फ़ाइल प्रबंधक बन जाता है, तो किसी भी प्रकार का सहयोग मददगार होगा।</sub>
 </p>
 
 > [!IMPORTANT]
-> **rustyfiles को केवल इस रिपॉजिटरी के [Releases](https://github.com/gelenmedya/rustyfiles/releases),
-> [rustyfiles.com](https://rustyfiles.com) (जो यहाँ लिंक करता है) या इसके [Scoop बकेट](https://github.com/gelenmedya/scoop-rustyfiles) से ही प्राप्त करें।**
-> इंस्टॉल की गई प्रतियां Releases से स्वयं अपडेट हो जाती हैं। rustyfiles.org जैसी साइटें और अन्य खातों पर इस रिपॉजिटरी की प्रतियां
-> मेरी नहीं हैं, और rustyfiles.org द्वारा दिया जाने वाला डाउनलोड हमारी फ़ाइल नहीं थी। rustyfiles की ओर से कोई भी आपसे इसे इंस्टॉल करने या
+> **glassui को केवल इस रिपॉजिटरी के [Releases](https://github.com/mhadiglobel-bot/glassui/releases),
+> [glassui.affhat.com](https://glassui.affhat.com) (जो यहाँ लिंक करता है) या इसके [Scoop बकेट](https://github.com/mhadiglobel-bot/glassui) से ही प्राप्त करें।**
+> इंस्टॉल की गई प्रतियां Releases से स्वयं अपडेट हो जाती हैं। unofficial look-alike sites जैसी साइटें और अन्य खातों पर इस रिपॉजिटरी की प्रतियां
+> मेरी नहीं हैं, और unofficial look-alike sites द्वारा दिया जाने वाला डाउनलोड हमारी फ़ाइल नहीं थी। glassui की ओर से कोई भी आपसे इसे इंस्टॉल करने या
 > ठीक करने के लिए PowerShell या Run बॉक्स में कोई कमांड पेस्ट करने के लिए नहीं कहेगा: ऐसा करने वाला कोई भी कमेंट या संदेश मैलवेयर है। GitHub
 > प्रत्येक रिलीज़ फ़ाइल के बगल में उसका SHA-256 दिखाता है, और प्रत्येक रिलीज़ के नोट्स के अंत में इसके VirusTotal विश्लेषण दिए होते हैं।
 
 <p align="center">
-  <a href="https://trendshift.io/repositories/346358?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-346358"><img alt="rustyfiles on Trendshift: repository of the day" src="https://trendshift.io/api/badge/trendshift/repositories/346358/daily" width="250" height="55"></a>
-  <a href="https://trendshift.io/repositories/346358?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-346358"><img alt="rustyfiles on Trendshift: Rust repository of the day" src="https://trendshift.io/api/badge/trendshift/repositories/346358/daily?language=Rust" width="250" height="55"></a>
+  <a href="https://trendshift.io/repositories/346358?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-346358"><img alt="glassui on Trendshift: repository of the day" src="https://trendshift.io/api/badge/trendshift/repositories/346358/daily" width="250" height="55"></a>
+  <a href="https://trendshift.io/repositories/346358?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-346358"><img alt="glassui on Trendshift: Rust repository of the day" src="https://trendshift.io/api/badge/trendshift/repositories/346358/daily?language=Rust" width="250" height="55"></a>
 </p>
 
 <table>
@@ -87,26 +85,26 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/readme/projects-dark.png">
-  <img alt="rustyfiles विवरण दृश्य में एक प्रोजेक्ट्स फ़ोल्डर दिखा रहा है, जिसमें टैब, एक पाथ बार और साइडबार में पिन किए गए फ़ोल्डर हैं; डेस्कटॉप वॉलपेपर के ऊपर विंडो कांच जैसी पारदर्शी है" src="docs/readme/projects-light.png" width="100%">
+  <img alt="glassui विवरण दृश्य में एक प्रोजेक्ट्स फ़ोल्डर दिखा रहा है, जिसमें टैब, एक पाथ बार और साइडबार में पिन किए गए फ़ोल्डर हैं; डेस्कटॉप वॉलपेपर के ऊपर विंडो कांच जैसी पारदर्शी है" src="docs/readme/projects-light.png" width="100%">
 </picture>
 
 <sub>Windows, प्रायोगिक HyperGlass बैकग्राउंड के साथ (सेटिंग्स › दिखावट)। डिफ़ॉल्ट रूप से एक्सप्लोरर की तरह Mica होता है।</sub>
 
 ## गति (Speed)
 
-<img alt="फ़ोल्डर खोलना: फ़ाइल एक्सप्लोरर, Files, Arke और Sigma की तुलना में rustyfiles" src="docs/readme/compare-speed.png" width="100%">
+<img alt="फ़ोल्डर खोलना: फ़ाइल एक्सप्लोरर, Files, Arke और Sigma की तुलना में glassui" src="docs/readme/compare-speed.png" width="100%">
 
-जब rustyfiles बैकग्राउंड में चल रहा हो (सेटिंग्स › उन्नत), तो 100,000 फ़ाइलों वाला फ़ोल्डर 101 ms में खुल जाता है, और ऐप के
-कोल्ड स्टार्ट से 237 ms में; फ़ाइल एक्सप्लोरर को 1.15 s लगते हैं। हमारे द्वारा मापे गए सभी फ़ाइल प्रबंधकों में—जिसमें Arke भी शामिल है—rustyfiles प्रत्येक फ़ोल्डर में सबसे तेज़ रहा, चाहे कोल्ड स्टार्ट से हो या बैकग्राउंड में चलते हुए। ये आंकड़े ऐप में अंतर्निहित गति परीक्षण (सेटिंग्स › गति परीक्षण) से लिए गए हैं, ताकि आप इन्हें अपने स्वयं के पीसी पर जांच सकें।
+जब glassui बैकग्राउंड में चल रहा हो (सेटिंग्स › उन्नत), तो 100,000 फ़ाइलों वाला फ़ोल्डर 101 ms में खुल जाता है, और ऐप के
+कोल्ड स्टार्ट से 237 ms में; फ़ाइल एक्सप्लोरर को 1.15 s लगते हैं। हमारे द्वारा मापे गए सभी फ़ाइल प्रबंधकों में—जिसमें Arke भी शामिल है—glassui प्रत्येक फ़ोल्डर में सबसे तेज़ रहा, चाहे कोल्ड स्टार्ट से हो या बैकग्राउंड में चलते हुए। ये आंकड़े ऐप में अंतर्निहित गति परीक्षण (सेटिंग्स › गति परीक्षण) से लिए गए हैं, ताकि आप इन्हें अपने स्वयं के पीसी पर जांच सकें।
 
 <details>
 <summary><b>प्रत्येक माप और इसे कैसे लिया गया</b></summary>
 
 #### फ़ोल्डर खोलना
 
-एक नई विंडो में, ऐप शुरू होने से लेकर फ़ोल्डर की सूची के स्थिर होने तक का समय। वार्म-अप के बाद तीन रन का माध्य (median); सभी ऐप्स में फ़ोल्डर और प्रोग्राम पहले से ही Windows फ़ाइल कैश में हैं। «बैकग्राउंड में»: ऐप की प्रक्रिया पहले से चल रही थी, जैसा कि rustyfiles, Arke और Files डिफ़ॉल्ट रूप से रखते हैं (rustyfiles: सेटिंग्स › उन्नत › विंडो बंद करने पर बैकग्राउंड में चलते रहें)। «शुरू से (कोल्ड स्टार्ट)»: ऐप की कोई भी प्रक्रिया चल नहीं रही थी।
+एक नई विंडो में, ऐप शुरू होने से लेकर फ़ोल्डर की सूची के स्थिर होने तक का समय। वार्म-अप के बाद तीन रन का माध्य (median); सभी ऐप्स में फ़ोल्डर और प्रोग्राम पहले से ही Windows फ़ाइल कैश में हैं। «बैकग्राउंड में»: ऐप की प्रक्रिया पहले से चल रही थी, जैसा कि glassui, Arke और Files डिफ़ॉल्ट रूप से रखते हैं (glassui: सेटिंग्स › उन्नत › विंडो बंद करने पर बैकग्राउंड में चलते रहें)। «शुरू से (कोल्ड स्टार्ट)»: ऐप की कोई भी प्रक्रिया चल नहीं रही थी।
 
-| फ़ोल्डर | rustyfiles, बैकग्राउंड में | rustyfiles, शुरू से | फ़ाइल एक्सप्लोरर | [Files](https://files.community) (बैकग्राउंड में) | [Arke](https://github.com/Koimsurai/Arke), बैकग्राउंड में | Arke, शुरू से | [Explorer++](https://explorerplusplus.com) | [Double Commander](https://doublecmd.sourceforge.io) |
+| फ़ोल्डर | glassui, बैकग्राउंड में | glassui, शुरू से | फ़ाइल एक्सप्लोरर | [Files](https://files.community) (बैकग्राउंड में) | [Arke](https://github.com/Koimsurai/Arke), बैकग्राउंड में | Arke, शुरू से | [Explorer++](https://explorerplusplus.com) | [Double Commander](https://doublecmd.sourceforge.io) |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|
 | खाली फ़ोल्डर | **52 ms** | 180 ms | 972 ms | 700 ms | 74 ms | 291 ms | 494 ms | 544 ms |
 | 1,000 फ़ाइलें | **52 ms** | 195 ms | 1,147 ms | 1,489 ms | 78 ms | 300 ms | 824 ms | 590 ms |
@@ -115,7 +113,7 @@
 | 2,000 छवियां | **49 ms** | 191 ms | 1,152 ms | 1,401 ms | 51 ms | 302 ms | 839 ms | 548 ms |
 | 100,000 फ़ाइलों को सूचीबद्ध करने के बाद मेमोरी | 52 MB | 63 MB | 87 MB | 278 MB | 73 MB | 66 MB | 226 MB | 140 MB |
 
-[Sigma File Manager](https://github.com/aleksey-hoffman/sigma-file-manager) 346 ms में शुरू होता है; इसे यह नहीं बताया जा सकता कि कौन सा फ़ोल्डर खोलना है, इसलिए इसकी अपनी पंक्ति नहीं है। एक ही कंप्यूटर (Ryzen 7 9800X3D, 32 GB, NVMe SSD, Windows 11) पर मापा गया: rustyfiles 1.1.5, Files 4.3 और Arke 0.12 को 2026-12-08 को; फ़ाइल एक्सप्लोरर (खाली फ़ोल्डर को छोड़कर), Explorer++ और Double Commander को 2026-12-02 को। मेमोरी विंडो की अपनी प्रक्रिया का निजी वर्किंग सेट (टास्क मैनेजर का आंकड़ा) है; एकाधिक प्रक्रियाओं वाले ऐप्स में केवल उसी की गिनती की जाती है।
+[Sigma File Manager](https://github.com/aleksey-hoffman/sigma-file-manager) 346 ms में शुरू होता है; इसे यह नहीं बताया जा सकता कि कौन सा फ़ोल्डर खोलना है, इसलिए इसकी अपनी पंक्ति नहीं है। एक ही कंप्यूटर (Ryzen 7 9800X3D, 32 GB, NVMe SSD, Windows 11) पर मापा गया: glassui 1.1.5, Files 4.3 और Arke 0.12 को 2026-12-08 को; फ़ाइल एक्सप्लोरर (खाली फ़ोल्डर को छोड़कर), Explorer++ और Double Commander को 2026-12-02 को। मेमोरी विंडो की अपनी प्रक्रिया का निजी वर्किंग सेट (टास्क मैनेजर का आंकड़ा) है; एकाधिक प्रक्रियाओं वाले ऐप्स में केवल उसी की गिनती की जाती है।
 
 #### 100,000 फ़ाइलों वाला फ़ोल्डर जो लगातार बदल रहा है
 
@@ -136,7 +134,7 @@
 | इंटरफ़ेस थ्रेड पर प्रति फ़्रेम लागत | 2.1 ms | 4.6 ms | 7.9 ms | 16.8 ms |
 | फ़्रेमों के बीच का समय | 3.3 ms | 5.3 ms | 9.9 ms | 17.3 ms |
 
-7.7 सेकंड में 2,182 फ़्रेम; 60 Hz पर एक फ़्रेम से लंबा केवल एक अंतराल। इसे स्वयं `RUSTYFILES_TRACE_LIVE=1` और
+7.7 सेकंड में 2,182 फ़्रेम; 60 Hz पर एक फ़्रेम से लंबा केवल एक अंतराल। इसे स्वयं `GLASSUI_TRACE_LIVE=1` और
 `RUST_LOG=warn,rf_app=info` के साथ मापें, और `GPUI_FRAME_LOG=frames.tsv` के साथ फ़्रेम रिकॉर्ड करें।
 
 #### खुली हुई विंडो में नया टैब
@@ -151,23 +149,23 @@
 
 #### फ़ाइल के नाम से खोजें
 
-rustyfiles स्थानीय ड्राइव के नामों का एक इंडेक्स रखता है और उसी से खोजों का उत्तर देता है। 3.6 मिलियन फ़ाइलों और फ़ोल्डरों वाले
+glassui स्थानीय ड्राइव के नामों का एक इंडेक्स रखता है और उसी से खोजों का उत्तर देता है। 3.6 मिलियन फ़ाइलों और फ़ोल्डरों वाले
 यूज़र फ़ोल्डर के सभी सबफ़ोल्डरों में «rapor» की खोज, स्क्रीन पर परिणामों के बदलना बंद होने तक मापी गई:
 
 | | समय |
 |---|--:|
-| rustyfiles 0.4 | **0.38 s** |
+| glassui 0.4 | **0.38 s** |
 | फ़ाइल एक्सप्लोरर | 1.8 s (4 रन में से सबसे तेज़; बाकियों को 11–32 s लगे) |
 
 इंडेक्स प्रत्येक अलग नाम को केवल एक बार सहेजता है: 4.8 मिलियन प्रविष्टियों लेकिन 490 हज़ार अलग-अलग नामों वाली ड्राइव
-61 MB जगह लेती है। जब rustyfiles खुला होता है तो एक फ़ोल्डर वॉचर इसे अपडेट रखता है; रन के बीच, NTFS चेंज जर्नल
+61 MB जगह लेती है। जब glassui खुला होता है तो एक फ़ोल्डर वॉचर इसे अपडेट रखता है; रन के बीच, NTFS चेंज जर्नल
 (एडमिनिस्ट्रेटर अधिकारों के बिना पढ़ा गया) बताता है कि कौन से फ़ोल्डर बदले हैं, इसलिए स्टार्टअप केवल उन्हीं को फिर से सूचीबद्ध करता है: यहाँ C: के लिए 0.2 s,
 जहाँ पूर्ण स्कैन में 30 s लगते हैं। एप्लिकेशन डेटा, कैश, `node_modules` और `.git` को बाहर रखा गया है; इनमें से किसी के अंदर
 शुरू की गई खोज डिस्क को स्कैन करती है:
 
 | `C:\Windows` में `*.dll` (342,492 आइटम, 116,851 फ़ोल्डर, कैश लोड होने के साथ) | समय |
 |---|--:|
-| rustyfiles | **7.8 s** |
+| glassui | **7.8 s** |
 | `dir /s /b` | 53 s |
 | PowerShell `Get-ChildItem -Recurse` | 105 s |
 
@@ -196,28 +194,28 @@ rustyfiles स्थानीय ड्राइव के नामों क�
 
 #### कॉपी करना
 
-<img alt="कॉपी करना: फ़ाइल एक्सप्लोरर, robocopy, FastCopy और TeraCopy की तुलना में rustyfiles" src="docs/readme/copy-speed.png" width="100%">
+<img alt="कॉपी करना: फ़ाइल एक्सप्लोरर, robocopy, FastCopy और TeraCopy की तुलना में glassui" src="docs/readme/copy-speed.png" width="100%">
 
 एक NVMe SSD से दूसरे में (C: से E:), प्रत्येक टूल के समाप्त होने का संकेत देने तक, तीन रन का माध्य:
 
-|  | rustyfiles | फ़ाइल एक्सप्लोरर / Files (Windows इंजन) | robocopy /MT:16 | FastCopy 5.12 | TeraCopy |
+|  | glassui | फ़ाइल एक्सप्लोरर / Files (Windows इंजन) | robocopy /MT:16 | FastCopy 5.12 | TeraCopy |
 |---|--:|--:|--:|--:|--:|
 | 10,000 छोटी फ़ाइलें (40 MB) | **1.0 s** | 17.0 s | **1.0 s** | 5.1 s | 5.3 s |
 | 150 फ़ोटो और क्लिप (3.3 GB) | **0.70 s** | 1.32 s | 0.82 s | 0.98 s | 3.02 s |
 | 4.3 GB की एक फ़ाइल | 1.53 s | 1.92 s | 1.66 s | **1.35 s** | 3.41 s |
 | बिना DRAM वाले SSD (exFAT) पर 10,000 छोटी फ़ाइलें | 3.9 s | 44.9 s | **2.0 s** | 32.5 s | 17.4 s |
 
-घूमने वाली डिस्क (स्पिनिंग डिस्क या USB केस) पर, rustyfiles फ़ाइल एक्सप्लोरर की तरह ही एक बार में एक फ़ाइल कॉपी करता है।
+घूमने वाली डिस्क (स्पिनिंग डिस्क या USB केस) पर, glassui फ़ाइल एक्सप्लोरर की तरह ही एक बार में एक फ़ाइल कॉपी करता है।
 
 #### हटाना और एक्सट्रैक्ट करना
 
-|  | rustyfiles | Windows इंजन (फ़ाइल एक्सप्लोरर) |
+|  | glassui | Windows इंजन (फ़ाइल एक्सप्लोरर) |
 |---|--:|--:|
 | रीसायकल बिन में 20,000 फ़ाइलें (2.48 GB) | **0.02 s** | 2.3 s |
 | 10,000 फ़ाइलों वाला ZIP एक्सट्रैक्ट करना | **3.2 s** | 26.2 s |
 
 रीसायकल बिन परीक्षण [Arke का अपना परीक्षण](https://github.com/Koimsurai/Arke/blob/main/docs/benchmarks.md) है: 1,000 फ़ाइलों वाले 20 फ़ोल्डर,
-Delete कुंजी दबाने से लेकर फ़ोल्डर के गायब होने तक मापा गया। उन्हीं फ़ाइलों के साथ Arke 0.12 को 22 ms लगे (तीन का माध्य; rustyfiles को 19 ms)।
+Delete कुंजी दबाने से लेकर फ़ोल्डर के गायब होने तक मापा गया। उन्हीं फ़ाइलों के साथ Arke 0.12 को 22 ms लगे (तीन का माध्य; glassui को 19 ms)।
 
 कॉपी इंजन नाम के टकराव को स्वयं संभालता है (बदलें, छोड़ें या दोनों रखें), रोकता और फिर से शुरू करता है, प्रत्येक कॉपी को बाइट-दर-बाइट सत्यापित कर सकता है और इसकी गति को सीमित कर सकता है। कॉपी परीक्षण स्क्रिप्ट `crates/rf-win/examples/copybench.rs` है।
 
@@ -240,7 +238,7 @@ Delete कुंजी दबाने से लेकर फ़ोल्डर
 **नेविगेशन।** टैब जिन्हें आप पुनर्व्यवस्थित करने या नई विंडो में ले जाने के लिए खींच सकते हैं। विभाजित पैनलों सहित किसी विंडो के टैब को
 एक नामित सत्र के रूप में सहेजें और बाद में फिर से खोलें। एक नया टैब होम या उस फ़ोल्डर को खोलता है जिसमें आप हैं (सेटिंग्स › सामान्य)। डबल पैनल। विवरण, ग्रिड, सूची और कॉलम दृश्य (एक्सप्लोरर की तरह सूची कॉलम दर कॉलम भरी जा सकती है), एक्सप्लोरर के कॉम्पैक्ट दृश्य जैसे कॉम्पैक्ट आइटम, समूहीकरण, पूर्वावलोकन पैनल, खोज, रंग टैग, Shelf, लाइब्रेरी, नेटवर्क शेयर और FTP। एक Git स्थिति कॉलम।
 मांग पर फ़ोल्डर का आकार: «आकार की गणना करें» पर क्लिक करें; रीस्टार्ट करने पर इन्हें याद रखा जाता है और डिस्क पर आकार दिखाया जा सकता है।
-किसी फ़ोल्डर या ड्राइव पर «डिस्क उपयोग दिखाएं» सबसे बड़े से सबसे छोटे क्रम में सबसे अधिक स्थान घेरने वाली चीज़ों को सूचीबद्ध करता है, साथ ही एक ट्री मैप भी दिखाता है जिस पर क्लिक करके आप नेविगेट कर सकते हैं। Libraries और Gallery जैसे वर्चुअल फ़ोल्डर rustyfiles में खुलते हैं, और Windows द्वारा This PC में सूचीबद्ध डिवाइस (USB फ़ोन या Phone Link) होम पेज पर डिवाइस में दिखाई देते हैं।
+किसी फ़ोल्डर या ड्राइव पर «डिस्क उपयोग दिखाएं» सबसे बड़े से सबसे छोटे क्रम में सबसे अधिक स्थान घेरने वाली चीज़ों को सूचीबद्ध करता है, साथ ही एक ट्री मैप भी दिखाता है जिस पर क्लिक करके आप नेविगेट कर सकते हैं। Libraries और Gallery जैसे वर्चुअल फ़ोल्डर glassui में खुलते हैं, और Windows द्वारा This PC में सूचीबद्ध डिवाइस (USB फ़ोन या Phone Link) होम पेज पर डिवाइस में दिखाई देते हैं।
 Windows को ज्ञात क्लाउड फ़ोल्डर (OneDrive, Proton Drive, Dropbox, MEGA और अन्य) साइडबार में हैं।
 
 **फ़ाइलें।** नाम बदलने, कॉपी करने, स्थानांतरित करने, रीसायकल बिन में हटाने और फ़ोल्डरों को समतल (flatten) करने के लिए अनडू और रीडू।
@@ -248,7 +246,7 @@ Windows को ज्ञात क्लाउड फ़ोल्डर (OneDriv
 
 **संपीड़ित फ़ाइलें।** पासवर्ड से सुरक्षित ZIP, 7z और RAR सहित ZIP, 7z, RAR, tar परिवार और ISO फ़ोल्डर के रूप में खुलते हैं। ZIP, 7z और tar के अंदर जोड़ना, हटाना और नाम बदलना। सभी कोर पर ZIP, 7z और tar.zst बनाना। पढ़ने का काम शुद्ध Rust में बने हमारे अपने इंजन [rarchive](https://github.com/gelenmedya/rarchive) ([crates.io पर](https://crates.io/crates/rarchive) भी उपलब्ध) द्वारा किया जाता है: यह 1.3 GB की WinRAR फ़ाइल को UnRAR की तुलना में दस गुना तेज़ी से अनज़िप करता है।
 
-**Windows।** वैकल्पिक रूप से, डिफ़ॉल्ट फ़ाइल प्रबंधक: फ़ोल्डर, <kbd>Win</kbd>+<kbd>E</kbd>, This PC और रीसायकल बिन rustyfiles में खुलते हैं। वैकल्पिक रूप से, अन्य ऐप्स के Open, Save और Select folder संवाद बॉक्स भी rustyfiles में खुलते हैं (सेटिंग्स › उन्नत), और वहाँ एक पिन बटन प्रत्येक ऐप के लिए एक प्रारंभिक फ़ोल्डर सहेजता है।
+**Windows।** वैकल्पिक रूप से, डिफ़ॉल्ट फ़ाइल प्रबंधक: फ़ोल्डर, <kbd>Win</kbd>+<kbd>E</kbd>, This PC और रीसायकल बिन glassui में खुलते हैं। वैकल्पिक रूप से, अन्य ऐप्स के Open, Save और Select folder संवाद बॉक्स भी glassui में खुलते हैं (सेटिंग्स › उन्नत), और वहाँ एक पिन बटन प्रत्येक ऐप के लिए एक प्रारंभिक फ़ोल्डर सहेजता है।
 Photos या किसी अन्य Store ऐप में खोली गई छवियां और वीडियो अपने फ़ोल्डर के साथ आते हैं, इसलिए उनके पिछला और अगला बटन काम करते हैं। एक्सप्लोरर के `/select,` और `shell:` पाथ काम करते हैं। Mica, डार्क मोड और सिस्टम का एक्सेंट रंग।
 जब कोई गेम या रेंडर GPU को पूरी तरह व्यस्त कर देता है, तो ड्राइंग CPU पर चली जाती है और बिना किसी झिलमिलाहट के वापस आ जाती है।
 
@@ -265,7 +263,7 @@ Photos या किसी अन्य Store ऐप में खोली ग�
 
 </details>
 
-<img alt="rustyfiles ग्रिड दृश्य में Windows डेस्कटॉप वॉलपेपर वाला एक फ़ोल्डर दिखा रहा है, उनमें से एक चयनित है और HyperGlass बैकग्राउंड के ऊपर दाईं ओर पूर्वावलोकन पैनल में दिखाया गया है" src="docs/readme/grid.png" width="100%">
+<img alt="glassui ग्रिड दृश्य में Windows डेस्कटॉप वॉलपेपर वाला एक फ़ोल्डर दिखा रहा है, उनमें से एक चयनित है और HyperGlass बैकग्राउंड के ऊपर दाईं ओर पूर्वावलोकन पैनल में दिखाया गया है" src="docs/readme/grid.png" width="100%">
 
 ## DirectLook
 
@@ -273,7 +271,7 @@ Photos या किसी अन्य Store ऐप में खोली ग�
 
 ## Ferry
 
-AirDrop की तरह ही, एक ही नेटवर्क पर अपने अन्य कंप्यूटरों पर rustyfiles में फ़ाइलें और फ़ोल्डर भेजें:
+AirDrop की तरह ही, एक ही नेटवर्क पर अपने अन्य कंप्यूटरों पर glassui में फ़ाइलें और फ़ोल्डर भेजें:
 राइट-क्लिक › **Ferry के साथ भेजें**। जब तक आप इसे सेटिंग्स › Ferry में सक्रिय नहीं करते, तब तक यह बंद रहता है।
 
 <img alt="सेटिंग्स › Ferry दो आस-पास के डिवाइस दिखा रहा है, एक पेयर किया गया Windows पीसी अपनी मापी गई गति के साथ और एक MacBook अनुमानित गति के साथ; एक Windows अधिसूचना पूछ रही है कि क्या MacBook से फ़ाइलें स्वीकार करनी हैं, और स्टेटस बार 61 प्रतिशत पर ट्रांसफ़र दिखा रहा है" src="docs/readme/ferry.png" width="100%">
@@ -298,13 +296,13 @@ AirDrop की तरह ही, एक ही नेटवर्क पर अ�
 
 ## HyperDownload
 
-rustyfiles का अपना डाउनलोड प्रबंधक, एक ऐड-ऑन: सेटिंग्स › ऐड-ऑन › HyperDownload › **इंस्टॉल करें**। एक ही समय में कई कनेक्शनों के माध्यम से एक फ़ाइल, जहां रुका था वहीं से रोकना और फिर से शुरू करना, टोरेंट और मैग्नेट लिंक, एक डाउनलोड पृष्ठ, और ऐसे वीडियो जो डाउनलोड पूरा होने से पहले DirectLook में चलने लगते हैं। यह एक अलग प्रोग्राम है ([सोर्स कोड](https://github.com/gelenmedya/hyperdownload), MIT), जो केवल तभी डाउनलोड होता है जब आप 'इंस्टॉल करें' पर क्लिक करते हैं, पहले इसके SHA-256 से इसकी जांच की जाती है और इसे किसी भी समय हटाया जा सकता है।
+glassui का अपना डाउनलोड प्रबंधक, एक ऐड-ऑन: सेटिंग्स › ऐड-ऑन › HyperDownload › **इंस्टॉल करें**। एक ही समय में कई कनेक्शनों के माध्यम से एक फ़ाइल, जहां रुका था वहीं से रोकना और फिर से शुरू करना, टोरेंट और मैग्नेट लिंक, एक डाउनलोड पृष्ठ, और ऐसे वीडियो जो डाउनलोड पूरा होने से पहले DirectLook में चलने लगते हैं। यह एक अलग प्रोग्राम है ([सोर्स कोड](https://github.com/gelenmedya/hyperdownload), MIT), जो केवल तभी डाउनलोड होता है जब आप 'इंस्टॉल करें' पर क्लिक करते हैं, पहले इसके SHA-256 से इसकी जांच की जाती है और इसे किसी भी समय हटाया जा सकता है।
 
 ## Windows पर प्रायोगिक: HyperGlass, Dock और डेस्कटॉप
 
 डिफ़ॉल्ट रूप से बंद और प्रारंभिक चरण में: दो मॉनिटर वाले कंप्यूटर पर निर्मित और परीक्षित। कुछ कमियों की अपेक्षा करें और कृपया हमें बताएं कि आपको क्या मिलता है। एक्सप्लोरर नीचे चलता रहता है; डिस्क पर Windows की किसी भी चीज़ को हटाया या बदला नहीं जाता है।
 
-<img alt="नीचे rustyfiles Dock के साथ एक डेस्कटॉप (तीन द्वीप: स्टार्ट और खोज, पिन किए गए और चल रहे ऐप्स, ट्रे और घड़ी), बाईं ओर पिन किए गए ऐप्स और हाल की फ़ाइलों के साथ Dock का स्टार्ट पैनल खुला है, केंद्र में adobe के लिए मिले ऐप्स के साथ HyperSearch है, और दाईं ओर Wi-Fi, ब्लूटूथ, ईथरनेट, बजने वाले गाने, वॉल्यूम और ब्राइटनेस के साथ कंट्रोल सेंटर है" src="docs/readme/shell.png" width="100%">
+<img alt="नीचे glassui Dock के साथ एक डेस्कटॉप (तीन द्वीप: स्टार्ट और खोज, पिन किए गए और चल रहे ऐप्स, ट्रे और घड़ी), बाईं ओर पिन किए गए ऐप्स और हाल की फ़ाइलों के साथ Dock का स्टार्ट पैनल खुला है, केंद्र में adobe के लिए मिले ऐप्स के साथ HyperSearch है, और दाईं ओर Wi-Fi, ब्लूटूथ, ईथरनेट, बजने वाले गाने, वॉल्यूम और ब्राइटनेस के साथ कंट्रोल सेंटर है" src="docs/readme/shell.png" width="100%">
 
 <sub>एक ही डेस्कटॉप के तीन स्क्रीनशॉट से एक साथ जोड़े गए स्टार्ट, HyperSearch और कंट्रोल सेंटर (ये सभी एक साथ नहीं खुलते हैं)।</sub>
 
@@ -313,7 +311,7 @@ rustyfiles का अपना डाउनलोड प्रबंधक, ए�
 
 - **HyperGlass** (सेटिंग्स › दिखावट) एक पांचवां बैकग्राउंड है: विंडो का बैकग्राउंड कांच जैसा है जो पीछे की चीज़ों को मोड़ता और धुंधला (frosted) करता है।
 - **Dock** (सेटिंग्स › Dock, एक सिंगल टॉगल) Windows टास्कबार के स्थान पर प्रत्येक मॉनिटर के निचले भाग में तीन कांच के द्वीप रखता है: एक अपना स्टार्ट और खोज पैनल, विंडो पूर्वावलोकन के साथ चल रहे और पिन किए गए ऐप्स, ट्रे आइकन, एक कंट्रोल सेंटर और एक अधिसूचना पैनल। जब यह सक्रिय होता है, तो Windows कुंजी दबाने से Dock का स्टार्ट खुलता है, और <kbd>Alt</kbd>+<kbd>Tab</kbd> इसका स्विचर खोलता है। Dock को बंद करें और Windows के अपने विकल्प वापस आ जाएंगे।
-- rustyfiles द्वारा बनाया गया **डेस्कटॉप** Dock के साथ आता है: गोल कोनों के विकल्प के साथ आपका वॉलपेपर और आइकन।
+- glassui द्वारा बनाया गया **डेस्कटॉप** Dock के साथ आता है: गोल कोनों के विकल्प के साथ आपका वॉलपेपर और आइकन।
 - **प्रत्येक मॉनिटर के लिए ब्राइटनेस।** Windows में केवल लैपटॉप की अपनी स्क्रीन के लिए एक स्लाइडर होता है; Dock के कंट्रोल सेंटर में प्रत्येक मॉनिटर के लिए एक स्लाइडर है। बाहरी मॉनिटर DDC/CI के माध्यम से कॉन्फ़िगर किए जाते हैं, जिसका उपयोग पिछले पंद्रह वर्षों के लगभग सभी डेस्कटॉप मॉनिटर DisplayPort, HDMI और DVI पर करते हैं। यदि किसी मॉनिटर में स्लाइडर नहीं है, तो जांचें कि उसके अपने मेनू में DDC/CI सक्षम है या नहीं; कुछ डॉक, KVM स्विच और एडेप्टर इसे पास नहीं करते हैं।
 
 </details>
@@ -328,17 +326,17 @@ macOS 26 (Tahoe) के साथ Apple silicon और Intel। Windows ऐप �
 
 ## इंस्टॉलेशन (Installation)
 
-> **rustyfiles को केवल इस रिपॉजिटरी के Releases, [rustyfiles.com](https://rustyfiles.com), winget या Scoop से ही डाउनलोड करें।** rustyfiles.org और इसी तरह की अन्य साइटें हमारी नहीं हैं: rustyfiles.org एक छिपे हुए क्रिप्टोकरेंसी माइनर ([#1204](https://github.com/gelenmedya/rustyfiles/issues/1204)) के साथ एक प्रति वितरित करता है।
+> **glassui को केवल इस रिपॉजिटरी के Releases, [glassui.affhat.com](https://glassui.affhat.com), winget या Scoop से ही डाउनलोड करें।** unofficial look-alike sites और इसी तरह की अन्य साइटें हमारी नहीं हैं: unofficial look-alike sites एक छिपे हुए क्रिप्टोकरेंसी माइनर ([#1204](https://github.com/mhadiglobel-bot/glassui/issues/1204)) के साथ एक प्रति वितरित करता है।
 
-**Windows.** [rustyfiles-win-Setup.exe डाउनलोड करें](https://github.com/gelenmedya/rustyfiles/releases/latest/download/rustyfiles-win-Setup.exe)
+**Windows.** [glassui-win-Setup.exe डाउनलोड करें](https://github.com/mhadiglobel-bot/glassui/releases/latest/download/glassui-win-Setup.exe)
 (लगभग 50 MB) और इसे खोलें। यदि Windows कहता है «Windows protected your PC», तो **अधिक जानकारी (More info)** पर क्लिक करें और फिर
 **फिर भी चलाएं (Run anyway)** पर: इंस्टॉलर के पास अभी तक कोड हस्ताक्षर नहीं है, और प्रत्येक संस्करण को
 [VirusTotal](https://www.virustotal.com) पर स्कैन किया जाता है (रिपोर्ट इसके रिलीज़ नोट्स के अंत में लिंक की गई हैं)।
-rustyfiles अपने आप खुलता है और आपके स्टार्ट मेनू में दिखाई देता है। एडमिनिस्ट्रेटर पासवर्ड की आवश्यकता नहीं है; अपडेट
+glassui अपने आप खुलता है और आपके स्टार्ट मेनू में दिखाई देता है। एडमिनिस्ट्रेटर पासवर्ड की आवश्यकता नहीं है; अपडेट
 बैकग्राउंड में चुपचाप इंस्टॉल हो जाते हैं।
 
-**macOS (बीटा)।** [rustyfiles-mac.dmg डाउनलोड करें](https://github.com/gelenmedya/rustyfiles/releases/latest/download/rustyfiles-mac.dmg),
-इसे खोलें और rustyfiles को Applications में खींचें। Apple ने इसे साइन और नोटराइज़ किया है, इसलिए यह किसी भी अन्य Mac ऐप की तरह खुलता है।
+**macOS (बीटा)।** [glassui-mac.dmg डाउनलोड करें](https://github.com/mhadiglobel-bot/glassui/releases/latest/download/glassui-mac.dmg),
+इसे खोलें और glassui को Applications में खींचें। Apple ने इसे साइन और नोटराइज़ किया है, इसलिए यह किसी भी अन्य Mac ऐप की तरह खुलता है।
 
 <details>
 <summary><b>Scoop, पोर्टेबल, ARM64, डिफ़ॉल्ट फ़ाइल प्रबंधक, अनइंस्टॉलेशन</b></summary>
@@ -346,19 +344,19 @@ rustyfiles अपने आप खुलता है और आपके स्
 **[Scoop](https://scoop.sh) के साथ:**
 
 ```powershell
-scoop bucket add rustyfiles https://github.com/gelenmedya/scoop-rustyfiles
-scoop install rustyfiles/rustyfiles
+scoop bucket add glassui https://github.com/mhadiglobel-bot/glassui
+scoop install glassui/glassui
 ```
 
-**पोर्टेबल या ARM64:** एक पोर्टेबल ज़िप और एक ARM64 इंस्टॉलर (`rustyfiles-win-arm64-Setup.exe`)
-[Releases](https://github.com/gelenmedya/rustyfiles/releases) पृष्ठ पर उपलब्ध हैं। Windows 11 आवश्यक है
+**पोर्टेबल या ARM64:** एक पोर्टेबल ज़िप और एक ARM64 इंस्टॉलर (`glassui-win-arm64-Setup.exe`)
+[Releases](https://github.com/mhadiglobel-bot/glassui/releases) पृष्ठ पर उपलब्ध हैं। Windows 11 आवश्यक है
 (Windows 10 पर परीक्षण नहीं किया गया है)। Linux की योजना है।
 
-**rustyfiles में फ़ोल्डर और <kbd>Win</kbd>+<kbd>E</kbd>:** सेटिंग्स › उन्नत › डिफ़ॉल्ट फ़ाइल प्रबंधक के रूप में सेट करें को सक्षम करें। आप इसे किसी भी समय बंद कर सकते हैं।
+**glassui में फ़ोल्डर और <kbd>Win</kbd>+<kbd>E</kbd>:** सेटिंग्स › उन्नत › डिफ़ॉल्ट फ़ाइल प्रबंधक के रूप में सेट करें को सक्षम करें। आप इसे किसी भी समय बंद कर सकते हैं।
 
-किसी भी अन्य ऐप की तरह Windows सेटिंग्स › ऐप्स से **अनइंस्टॉल करें**। rustyfiles द्वारा बदला गया सब कुछ वापस फ़ाइल एक्सप्लोरर पर आ जाता है।
+किसी भी अन्य ऐप की तरह Windows सेटिंग्स › ऐप्स से **अनइंस्टॉल करें**। glassui द्वारा बदला गया सब कुछ वापस फ़ाइल एक्सप्लोरर पर आ जाता है।
 
-**क्या बिना अनइंस्टॉल किए rustyfiles की फ़ाइलें हटाए जाने (एंटीवायरस, टूटा हुआ अपडेट) के बाद अन्य ऐप्स के Open/Save संवाद बॉक्स क्रैश या बंद हो रहे हैं?** rustyfiles को फिर से शुरू करने से यह ठीक हो जाता है। यदि यह अब शुरू नहीं होता है, तो यह PowerShell कमांड सभी ऐप्स को Windows का अपना संवाद बॉक्स वापस लौटा देता है:
+**क्या बिना अनइंस्टॉल किए glassui की फ़ाइलें हटाए जाने (एंटीवायरस, टूटा हुआ अपडेट) के बाद अन्य ऐप्स के Open/Save संवाद बॉक्स क्रैश या बंद हो रहे हैं?** glassui को फिर से शुरू करने से यह ठीक हो जाता है। यदि यह अब शुरू नहीं होता है, तो यह PowerShell कमांड सभी ऐप्स को Windows का अपना संवाद बॉक्स वापस लौटा देता है:
 
 ```powershell
 Remove-Item -Recurse "HKCU:\Software\Classes\CLSID\{DC1C5A9C-E88A-4dde-A5A1-60F82A20AEF7}", "HKCU:\Software\Classes\CLSID\{C0B4E2F3-BA21-4773-8DBA-335EC946EB8B}"
@@ -372,19 +370,19 @@ Remove-Item -Recurse "HKCU:\Software\Classes\CLSID\{DC1C5A9C-E88A-4dde-A5A1-60F8
 आपको [Rust](https://rustup.rs) 1.95 या बाद के संस्करण और «C++ के साथ डेस्कटॉप विकास» कार्यभार के साथ Visual Studio Build Tools की आवश्यकता है (एक निर्भरता, zstd, C कोड संकलित करती है)।
 
 ```powershell
-git clone https://github.com/gelenmedya/rustyfiles
-cd rustyfiles
+git clone https://github.com/mhadiglobel-bot/glassui
+cd glassui
 .\scripts\install.ps1            # builds, then installs for your user
 .\scripts\install.ps1 -Default   # also makes it the default file manager
 .\scripts\install.ps1 -Uninstall
 ```
 
-`cargo run --release -p rf-app --bin rustyfiles` इसे इंस्टॉल किए बिना शुरू करता है। macOS ऐप Windows वर्कस्पेस के बाहर `macos/` और `crates/rf-mac` में स्थित है।
+`cargo run --release -p rf-app --bin glassui` इसे इंस्टॉल किए बिना शुरू करता है। macOS ऐप Windows वर्कस्पेस के बाहर `macos/` और `crates/rf-mac` में स्थित है।
 
 </details>
 
 **प्रश्न या विचार?** [Discord](https://discord.gg/K2banZ36zJ) पर नमस्ते कहें, या
-[rustyfiles.com](https://rustyfiles.com) पर जाएं।
+[glassui.affhat.com](https://glassui.affhat.com) पर जाएं।
 
 ## अंदर की बात (Under the hood)
 
@@ -417,7 +415,7 @@ cd rustyfiles
 
 | Crate | इसमें क्या है |
 |---|---|
-| `crates/rf-app` | Windows इंटरफ़ेस, और इसके दो प्रोग्राम: `rustyfiles` और `directlook` (`src/look/`) |
+| `crates/rf-app` | Windows इंटरफ़ेस, और इसके दो प्रोग्राम: `glassui` और `directlook` (`src/look/`) |
 | `crates/rf-win` | Windows और शेल के साथ एकीकरण, फ़ाइल संचालन इंजन |
 | `crates/rf-core` | दोनों प्लेटफ़ॉर्म द्वारा साझा किया गया मॉडल: स्थान, इतिहास, प्रविष्टियां, फ़ॉर्मेट |
 | `crates/rf-archive` | संपीड़ित फ़ाइल संचालन: ब्राउज़ करें, एक्सट्रैक्ट करें, बनाएं, संपादित करें |
@@ -436,21 +434,21 @@ Windows इंटरफ़ेस को [GPUI](https://gpui.rs) के साथ
 
 | चर (Variable) | प्रभाव |
 |---|---|
-| `RUSTYFILES_RENDERER` = `gpu`, `cpu` या `auto` | विंडो कहाँ ड्रॉ की जाए, इसे बाध्य करें |
-| `RUSTYFILES_CONFIG_DIR` = फ़ोल्डर | कॉन्फ़िगरेशन को किसी अन्य फ़ोल्डर में सहेजें (पोर्टेबल उपयोग) |
-| `RUSTYFILES_MULTI_INSTANCE=1` | एक ही समय में कई प्रतियों की अनुमति दें (परीक्षण) |
-| `RUSTYFILES_FRAME_LOG=1` | फ़्रेम समय रिकॉर्ड करें |
-| `RUSTYFILES_LOOK_TRACE=1` | stderr में DirectLook समय रिकॉर्ड करें |
-| `RUSTYFILES_MUTE=1` | DirectLook बिना ध्वनि के चलता है (परीक्षण) |
+| `GLASSUI_RENDERER` = `gpu`, `cpu` या `auto` | विंडो कहाँ ड्रॉ की जाए, इसे बाध्य करें |
+| `GLASSUI_CONFIG_DIR` = फ़ोल्डर | कॉन्फ़िगरेशन को किसी अन्य फ़ोल्डर में सहेजें (पोर्टेबल उपयोग) |
+| `GLASSUI_MULTI_INSTANCE=1` | एक ही समय में कई प्रतियों की अनुमति दें (परीक्षण) |
+| `GLASSUI_FRAME_LOG=1` | फ़्रेम समय रिकॉर्ड करें |
+| `GLASSUI_LOOK_TRACE=1` | stderr में DirectLook समय रिकॉर्ड करें |
+| `GLASSUI_MUTE=1` | DirectLook बिना ध्वनि के चलता है (परीक्षण) |
 
-कॉन्फ़िगरेशन `%APPDATA%\rustyfiles\settings.toml` में सहेजा जाता है, और DirectLook का उसके बगल में `directlook.toml` में।
+कॉन्फ़िगरेशन `%APPDATA%\glassui\settings.toml` में सहेजा जाता है, और DirectLook का उसके बगल में `directlook.toml` में।
 
 </details>
 
 <details>
 <summary><b>इसे कैसे बनाया गया है</b></summary>
 
-rustyfiles को AI प्रोग्रामिंग टूल्स के साथ लिखा गया है, और यह कोई रहस्य नहीं है। एक व्यक्ति तय करता है कि क्या बनाया जाना है
+glassui को AI प्रोग्रामिंग टूल्स के साथ लिखा गया है, और यह कोई रहस्य नहीं है। एक व्यक्ति तय करता है कि क्या बनाया जाना है
 और इसे कैसा व्यवहार करना चाहिए, एक वास्तविक पीसी (दो मॉनिटर, दैनिक कार्य) पर प्रत्येक परिवर्तन का परीक्षण करता है और जो टिकता नहीं है उसे हटा देता है।
 AI कोड का एक बड़ा हिस्सा लिखता है; यह तय नहीं करता कि क्या प्रकाशित किया जाए।
 
@@ -462,35 +460,34 @@ AI कोड का एक बड़ा हिस्सा लिखता ह�
 - **रिपोर्ट।** बग उन लोगों से आते हैं जो ऐप का उपयोग करते हैं। प्रत्येक समस्या का उत्तर दिया जाता है, सुधार सार्वजनिक रूप से किया जाता है, और इसे बंद करने से पहले रिपोर्ट करने वाले से इसका परीक्षण करने के लिए कहा जाता है।
 - **कोड।** पढ़ने और परखने के लिए सब कुछ MIT लाइसेंस के तहत यहाँ उपलब्ध है।
 
-Rust क्यों: एक फ़ाइल प्रबंधक को एक फ़ोल्डर में 100,000 फ़ाइलों के साथ भी तेज़ रहना होगा और कभी भी किसी का डेटा नहीं खोना चाहिए। Rust बिना गार्बेज कलेक्टर के गति देता है और रिलीज़ होने से पहले ही बग्स के पूरे परिवारों को खारिज कर देता है। rustyfiles शुरू से लिखा गया एक नया ऐप है, न कि एक्सप्लोरर का पुनर्लेखन; यह एक्सप्लोरर के साथ-साथ चलता है और डिस्क पर Windows की किसी भी चीज़ को नहीं बदलता है।
+Rust क्यों: एक फ़ाइल प्रबंधक को एक फ़ोल्डर में 100,000 फ़ाइलों के साथ भी तेज़ रहना होगा और कभी भी किसी का डेटा नहीं खोना चाहिए। Rust बिना गार्बेज कलेक्टर के गति देता है और रिलीज़ होने से पहले ही बग्स के पूरे परिवारों को खारिज कर देता है। glassui शुरू से लिखा गया एक नया ऐप है, न कि एक्सप्लोरर का पुनर्लेखन; यह एक्सप्लोरर के साथ-साथ चलता है और डिस्क पर Windows की किसी भी चीज़ को नहीं बदलता है।
 
 </details>
 
 ## स्थिति (Status)
 
-rustyfiles नया है, और इसके लेखक एक्सप्लोरर के बजाय हर दिन इसका उपयोग करते हैं। macOS ऐप उसी कोर पर एक प्रारंभिक बीटा है, और Linux बाद में आएगा। बग रिपोर्ट और पुल रिक्वेस्ट का स्वागत है।
+glassui नया है, और इसके लेखक एक्सप्लोरर के बजाय हर दिन इसका उपयोग करते हैं। macOS ऐप उसी कोर पर एक प्रारंभिक बीटा है, और Linux बाद में आएगा। बग रिपोर्ट और पुल रिक्वेस्ट का स्वागत है।
 
 ## यहाँ प्रदर्शित (Featured on)
 
-- [AlternativeTo](https://alternativeto.net/software/rustyfiles/about/), फ़ाइल एक्सप्लोरर के विकल्प के रूप में
+- [AlternativeTo](https://alternativeto.net/software/glassui/about/), फ़ाइल एक्सप्लोरर के विकल्प के रूप में
 - [Awesome GPUI](https://github.com/zed-industries/awesome-gpui#productivity), Productivity अनुभाग में
 - [Awesome Rust](https://github.com/rust-unofficial/awesome-rust#file-manager), फ़ाइल प्रबंधक अनुभाग में
 - [Scoop](https://scoop.sh), अपने स्वयं के बकेट से (देखें [इंस्टॉलेशन](#इंस्टॉलेशन-installation))
 
 ## प्रायोजक (Sponsors)
 
-rustyfiles मुफ़्त है और मुफ़्त ही रहेगा। ये लोग [GitHub Sponsors](https://github.com/sponsors/gelenmedya) और [Buy Me a Coffee](https://buymeacoffee.com/ozerguzel) पर इसके विकास का समर्थन करते हैं। धन्यवाद!
 
 - [mul0095](https://github.com/mul0095)
 - [nqt-mnm](https://github.com/nqt-mnm)
 
 ## आभार (Acknowledgements)
 
-rustyfiles अन्य लोगों के काम पर आधारित है, और इसने रास्ते में कई विचार उधार लिए हैं।
+glassui अन्य लोगों के काम पर आधारित है, और इसने रास्ते में कई विचार उधार लिए हैं।
 
 [Files](https://github.com/files-community/Files) ने दिखाया कि Windows के लिए एक आधुनिक फ़ाइल प्रबंधक कैसा हो सकता है। इसकी सुविधाओं का सेट हमारी चेकलिस्ट थी, इसकी सेटिंग्स और इसके लेआउट ने हमारी सेटिंग्स को आकार दिया, और डिफ़ॉल्ट फ़ाइल प्रबंधक के रूप में एक्सप्लोरर को बदलने के इसके दृष्टिकोण ने हमारा मार्गदर्शन किया। Files समुदाय को धन्यवाद।
 
-[GPUI](https://gpui.rs), [Zed](https://github.com/zed-industries/zed) संपादक का इंटरफ़ेस फ़्रेमवर्क, GPU पर Windows में rustyfiles के प्रत्येक पिक्सेल को ड्रॉ करता है और इतनी तेज़ विंडो को संभव बनाता है। इसे बनाने और साझा करने के लिए Zed टीम को धन्यवाद, और जिन घटकों पर हमने निर्माण किया है, उन gpui-kit के लिए [Longbridge](https://github.com/longbridge/gpui-kit) को धन्यवाद।
+[GPUI](https://gpui.rs), [Zed](https://github.com/zed-industries/zed) संपादक का इंटरफ़ेस फ़्रेमवर्क, GPU पर Windows में glassui के प्रत्येक पिक्सेल को ड्रॉ करता है और इतनी तेज़ विंडो को संभव बनाता है। इसे बनाने और साझा करने के लिए Zed टीम को धन्यवाद, और जिन घटकों पर हमने निर्माण किया है, उन gpui-kit के लिए [Longbridge](https://github.com/longbridge/gpui-kit) को धन्यवाद।
 
 DirectLook macOS के Quick Look और Paddy Xu के [QuickLook](https://github.com/QL-Win/QuickLook) के विचार का अनुसरण करता है, जो इसे सबसे पहले Windows पर लाए थे। rarchive ने Alexander Roshal के UnRAR सोर्स कोड से RAR फ़ॉर्मेट सीखा।
 
