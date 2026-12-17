@@ -686,4 +686,3 @@ the [privacy policy](PRIVACY.md).
 ## License
 
 MIT, see [LICENSE](LICENSE). The GPUI fork keeps Zed's Apache-2.0 license in its own repository.
-"# glassui" 
