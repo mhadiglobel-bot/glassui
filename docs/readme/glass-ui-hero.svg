@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" role="img" aria-labelledby="title desc">
+<title id="title">Glass UI</title><desc id="desc">A glass folder mark and two file panes. Select a file, then preview it with Space.</desc>
+<style>
+  .cursor { animation: aim 3.6s ease-in-out 1 both; }
+  .preview { animation: reveal 3.6s ease-out 1 both; }
+  .selection { animation: selectRow 3.6s ease-out 1 both; }
+  @keyframes aim { 0%, 18% { transform:translate(-32px,54px); opacity:0; } 26% { opacity:1; } 38%, 62% { transform:translate(0,0); opacity:1; } 85%, 100% { opacity:0; } }
+  @keyframes reveal { 0%, 57% { transform:translateY(12px); opacity:0; } 76%,100% { transform:translateY(0); opacity:1; } }
+  @keyframes selectRow { 0%,33% { opacity:.12; } 47%,100% { opacity:1; } }
+  @media (prefers-reduced-motion: reduce) { .cursor, .preview, .selection { animation:none; } .cursor { display:none; } }
+</style>
+<defs>
+  <linearGradient id="stage" x2="100%" y2="100%"><stop stop-color="#151d39"/><stop offset="1" stop-color="#090e1e"/></linearGradient>
+  <linearGradient id="window" x2="100%" y2="100%"><stop stop-color="#303c67"/><stop offset="1" stop-color="#151e3b"/></linearGradient>
+  <linearGradient id="art" x2="100%" y2="100%"><stop stop-color="#92ecff"/><stop offset="1" stop-color="#6a64f4"/></linearGradient>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0v30" fill="none" stroke="#b1c5ff" stroke-opacity=".07"/></pattern>
+</defs>
+<rect width="960" height="460" rx="28" fill="url(#stage)"/>
+<rect width="960" height="460" rx="28" fill="url(#grid)"/>
+<rect x="20" y="20" width="920" height="420" rx="20" fill="none" stroke="#90a7fa" stroke-opacity=".25"/>
+<g transform="translate(55 71) scale(.88)"><defs><linearGradient id="back" x2="100%" y2="100%"><stop stop-color="#637bfe"/><stop offset="1" stop-color="#3444ad"/></linearGradient><linearGradient id="pane" x2="100%" y2="100%"><stop stop-color="#f1fbff"/><stop offset=".47" stop-color="#b9e9ff"/><stop offset="1" stop-color="#79a2fc"/></linearGradient></defs><path d="M17 25a9 9 0 0 1 9-9h13l8 8h23a9 9 0 0 1 9 9v26a9 9 0 0 1-9 9H26a9 9 0 0 1-9-9Z" fill="url(#back)" stroke="#a6b4ff" stroke-width="2"/><rect x="28" y="34" width="54" height="41" rx="10" fill="#1b285a" opacity=".48"/><rect x="27" y="32" width="53" height="41" rx="9" fill="url(#pane)" stroke="#e4f7ff" stroke-width="2"/><path d="M34 41h38M46 42v22" fill="none" stroke="#374b8a" stroke-width="2.5" stroke-linecap="round"/><path d="M52 49h17m-17 7h12" fill="none" stroke="#4c67a6" stroke-width="2.4" stroke-linecap="round"/></g>
+<g font-family="system-ui, Segoe UI, sans-serif">
+<text x="68" y="208" fill="#f2f8ff" font-size="62" font-weight="700" letter-spacing="-2">Glass UI</text>
+<text x="72" y="247" fill="#c2cef2" font-size="19">A clearer way to work with files.</text>
+<rect x="72" y="292" width="232" height="39" rx="19.5" fill="#222e53" stroke="#52669a"/>
+<text x="188" y="317" text-anchor="middle" fill="#d9f5ff" font-size="14" font-weight="600">TABS · DUAL PANE · PREVIEW</text>
+<rect x="434" y="71" width="458" height="319" rx="19" fill="#0a1020" opacity=".75"/>
+<rect x="425" y="60" width="458" height="319" rx="19" fill="url(#window)" stroke="#768dc8"/>
+<path d="M426 103h456M426 139h456M543 139v240M706 139v240" stroke="#7f94cf" stroke-opacity=".44"/>
+<circle cx="448" cy="82" r="3" fill="#98c3ff"/><circle cx="460" cy="82" r="3" fill="#8a9ed8"/><circle cx="472" cy="82" r="3" fill="#7084b8"/>
+<rect x="496" y="70" width="105" height="26" rx="8" fill="#405183"/>
+<text x="510" y="88" fill="#f0f5ff" font-size="13">Projects</text><text x="615" y="88" fill="#bac7ed" font-size="13">Archive</text>
+<text x="446" y="125" fill="#e2eaff" font-size="13">Home / Projects</text>
+<g fill="#c5d2f2" font-size="13"><text x="445" y="172">Home</text><text x="445" y="205">Documents</text><text x="445" y="237">Downloads</text><text x="445" y="269">Pictures</text></g>
+<g font-size="12" font-weight="600" fill="#c5d2f2"><text x="560" y="166">NAME</text><text x="723" y="166">ARCHIVE</text></g>
+<rect class="selection" x="552" y="183" width="145" height="34" rx="7" fill="#435faa" stroke="#8cbbff"/>
+<g fill="#f0f5ff" font-size="14"><text x="568" y="205">Moodboard.png</text><text x="568" y="241">Notes.md</text><text x="568" y="277">Exports</text><text x="568" y="313">References</text><text x="723" y="205">2026</text><text x="723" y="241">Working files</text></g>
+<path class="cursor" d="M652 209v21l6-6 5 9 4-2-5-9 8-1z" fill="#e8f6ff" stroke="#111a32" stroke-width="2"/>
+<g class="preview">
+  <rect x="711" y="228" width="150" height="124" rx="11" fill="#1e294e" stroke="#849cdd"/>
+  <rect x="721" y="238" width="130" height="78" rx="6" fill="url(#art)"/>
+  <circle cx="819" cy="258" r="9" fill="#e4f9ff"/>
+  <path d="M721 302l36-36 23 23 16-14 35 41H728q-7 0-7-7z" fill="#293d84" opacity=".88"/>
+  <text x="724" y="338" fill="#eff5ff" font-size="13">Preview</text>
+  <rect x="807" y="324" width="42" height="19" rx="4" fill="#364979"/>
+  <text x="828" y="337" text-anchor="middle" fill="#e4efff" font-size="10">Space</text>
+</g>
+</g>
+</svg>

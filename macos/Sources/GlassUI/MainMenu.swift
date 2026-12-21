@@ -49,19 +49,19 @@ enum MainMenu {
     private typealias W = BrowserWindowController
 
     private static func appMenu(services: NSMenu) -> NSMenu {
-        let m = NSMenu(title: "glassui")
-        m.addItem(item(String(localized: "About glassui"), #selector(NSApplication.orderFrontStandardAboutPanel(_:))))
+        let m = NSMenu(title: "Glass UI")
+        m.addItem(item(String(localized: "About Glass UI"), #selector(NSApplication.orderFrontStandardAboutPanel(_:))))
         m.addItem(item(String(localized: "Check for Updates…"), #selector(AppDelegate.checkForUpdates(_:))))
         m.addItem(.separator())
         m.addItem(item(String(localized: "Settings…"), #selector(W.openSettings(_:)), ","))
         m.addItem(.separator())
         m.addItem(submenu(services))
         m.addItem(.separator())
-        m.addItem(item(String(localized: "Hide glassui"), #selector(NSApplication.hide(_:)), "h"))
+        m.addItem(item(String(localized: "Hide Glass UI"), #selector(NSApplication.hide(_:)), "h"))
         m.addItem(item(String(localized: "Hide Others"), #selector(NSApplication.hideOtherApplications(_:)), "h", [.command, .option]))
         m.addItem(item(String(localized: "Show All"), #selector(NSApplication.unhideAllApplications(_:))))
         m.addItem(.separator())
-        m.addItem(item(String(localized: "Quit glassui"), #selector(NSApplication.terminate(_:)), "q"))
+        m.addItem(item(String(localized: "Quit Glass UI"), #selector(NSApplication.terminate(_:)), "q"))
         return m
     }
 

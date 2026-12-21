@@ -5,7 +5,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleDisplayName</key>
-	<string>glassui</string>
+	<string>Glass UI</string>
 	<key>CFBundleDocumentTypes</key>
 	<array>
 		<dict>
@@ -157,7 +157,7 @@
 		<string>zh-Hant</string>
 	</array>
 	<key>CFBundleName</key>
-	<string>glassui</string>
+	<string>Glass UI</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>

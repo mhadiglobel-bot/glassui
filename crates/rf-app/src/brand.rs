@@ -7,7 +7,7 @@ use std::sync::Arc;
 
 use gpui_kit::RenderImage;
 
-/// The wordmark's SVG: ink `#f2f0ec` for "rusty", ember for "files" and the logo's own colours.
+/// The wordmark's SVG: ink `#f2f0ec` for the Glass UI lettering, plus the logo's own colours.
 pub const WORDMARK: &str = include_str!("../assets/glassui-wordmark.svg");
 
 /// The ink the wordmark is made with (for a dark background).
@@ -33,7 +33,7 @@ fn view_box(svg: &str) -> Option<(f32, f32)> {
     (v.len() == 4).then(|| (v[2], v[3]))
 }
 
-/// The wordmark as an `<svg>` element to put inside another SVG, `height` tall with its top left at (`x`, `y`), "rusty" in `ink`.
+/// The wordmark as an `<svg>` element to put inside another SVG, `height` tall with its top left at (`x`, `y`), lettering in `ink`.
 pub fn wordmark_nested(x: f32, y: f32, height: f32, ink: &str) -> String {
     let body = WORDMARK.find("<svg").map(|i| &WORDMARK[i..]).unwrap_or(WORDMARK);
     let width = height * wordmark_aspect();
@@ -41,7 +41,7 @@ pub fn wordmark_nested(x: f32, y: f32, height: f32, ink: &str) -> String {
     body.replace(WORDMARK_INK, ink)
 }
 
-/// The wordmark drawn `height_px` pixels tall (device pixels), "rusty" in `ink`, ready for GPUI: BGRA, straight alpha.
+/// The wordmark drawn `height_px` pixels tall (device pixels), lettering in `ink`, ready for GPUI: BGRA, straight alpha.
 pub fn wordmark_image(height_px: u32, ink: &str) -> Option<Arc<RenderImage>> {
     use resvg::{tiny_skia, usvg};
     let svg = WORDMARK.replace(WORDMARK_INK, ink);
