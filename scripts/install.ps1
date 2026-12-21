@@ -127,7 +127,7 @@ foreach ($lnkPath in @($startMenu) + $(if ($Desktop) { @($desktopLnk) } else { @
     $lnk = $shell.CreateShortcut($lnkPath)
     $lnk.TargetPath = Join-Path $dest "glassui.exe"
     $lnk.WorkingDirectory = $dest
-    $lnk.Description = "glassui - a fast file manager"
+    $lnk.Description = "Glass UI - a file manager"
     $lnk.Save()
 }
 if ($Default) {

@@ -1392,7 +1392,7 @@ pub fn main() {
             if !background_start && !no_window {
                 crate::i18n::set(settings::Settings::load().language);
                 rf_win::single_instance::notice(
-                    "glassui",
+                    "Glass UI",
                     t!("glassui zaten yönetici olarak çalışıyor ve normal açılan bir glassui ona ulaşamıyor. O pencereyi kullanın ya da onu kapatıp glassui'ı yeniden açın."),
                 );
             }

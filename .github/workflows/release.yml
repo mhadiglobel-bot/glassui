@@ -171,7 +171,7 @@ jobs:
       - name: Pack
         # (--signTemplate: Velopack hands every file it would sign to scripts/vpk-sign.ps1, which puts our launcher in place of its
         # stub, the file antivirus engines flag; issues 1200 and 1507)
-        run: vpk pack -u glassui -v ${{ steps.v.outputs.version }} -p publish -e glassui.exe --packTitle glassui --packAuthors "Özer Güzel" -i crates/rf-app/assets/glassui.ico -s crates/rf-app/assets/splash.gif --splashProgressColor "#ff6a1a" --signParallel 1 --signTemplate "powershell -NoProfile -ExecutionPolicy Bypass -File ${{ github.workspace }}/scripts/vpk-sign.ps1 ${{ github.workspace }}/launcher/x64/glassui-launcher.exe {{file}}"
+        run: vpk pack -u glassui -v ${{ steps.v.outputs.version }} -p publish -e glassui.exe --packTitle "Glass UI" --packAuthors "Özer Güzel" -i crates/rf-app/assets/glassui.ico -s crates/rf-app/assets/splash.gif --splashProgressColor "#8dbbff" --signParallel 1 --signTemplate "powershell -NoProfile -ExecutionPolicy Bypass -File ${{ github.workspace }}/scripts/vpk-sign.ps1 ${{ github.workspace }}/launcher/x64/glassui-launcher.exe {{file}}"
       # ARM64 is a Velopack channel of its own, win-arm64 (x64 stays on the default channel, win, that installed copies already
       # follow). An installed copy updates from the channel it was packed with, so each architecture only ever takes its own build.
       # Its files (glassui-win-arm64-Setup.exe, releases.win-arm64.json, ...) are packed into Releases-arm64 and go into the
@@ -181,7 +181,7 @@ jobs:
         # (there is none before the first release with ARM64: that one is packed without a delta)
         run: vpk download github -c win-arm64 -o Releases-arm64 --repoUrl https://github.com/${{ github.repository }} --token ${{ github.token }} ${{ steps.v.outputs.pre == 'true' && '--pre' || '' }}
       - name: Pack (ARM64)
-        run: vpk pack -u glassui -v ${{ steps.v.outputs.version }} -r win-arm64 -c win-arm64 -o Releases-arm64 -p publish-arm64 -e glassui.exe --packTitle glassui --packAuthors "Özer Güzel" -i crates/rf-app/assets/glassui.ico -s crates/rf-app/assets/splash.gif --splashProgressColor "#ff6a1a" --signParallel 1 --signTemplate "powershell -NoProfile -ExecutionPolicy Bypass -File ${{ github.workspace }}/scripts/vpk-sign.ps1 ${{ github.workspace }}/launcher/arm64/glassui-launcher.exe {{file}}"
+        run: vpk pack -u glassui -v ${{ steps.v.outputs.version }} -r win-arm64 -c win-arm64 -o Releases-arm64 -p publish-arm64 -e glassui.exe --packTitle "Glass UI" --packAuthors "Özer Güzel" -i crates/rf-app/assets/glassui.ico -s crates/rf-app/assets/splash.gif --splashProgressColor "#8dbbff" --signParallel 1 --signTemplate "powershell -NoProfile -ExecutionPolicy Bypass -File ${{ github.workspace }}/scripts/vpk-sign.ps1 ${{ github.workspace }}/launcher/arm64/glassui-launcher.exe {{file}}"
       - name: Check that our launcher was packed
         # nothing goes out with Velopack's stub by mistake: the portable zips' root glassui.exe must be our launcher
         shell: pwsh
